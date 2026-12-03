@@ -55,4 +55,4 @@ Working notes and decisions are in [PROGRESS.md](PROGRESS.md). Instructions for 
 
 ## Copyright
 
-© 2026 BRODYN. All rights reserved. The code and content are published for viewing as a portfolio; please do not copy them as your own.
+© 2026 BRODYN. All rights reserved. See [LICENSE](LICENSE). The code and content are published for viewing as a portfolio; please do not copy them as your own.
