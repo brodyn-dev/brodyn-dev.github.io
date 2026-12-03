@@ -28,6 +28,10 @@
 
 ## Log Round (terbaru atas)
 
+## 2026-12-03 — Training Log: link tukar ke demo rasmi Dreeve (PR #23)
+
+Dashboard sendiri jalan di PC user (Docker + Cloudflare Tunnel), jadi mati bila PC ditutup dan juga papar data latihan peribadi. Butang & footer kini link ke demo rasmi `https://demo.dreeve.app/dashboard` (disahkan 200, sample data). Copy declare jelas: instance sendiri tak dilink awam, butang = demo rasmi Dreeve (bukan instance user). Link GitHub fork kekal. Subdomain `metrain.brodynhq.com` tak dibuang dari DNS/tunnel — itu setting Cloudflare user.
+
 ## 2026-12-03 — Tamat sesi (kedua)
 
 PR #18-#22 merged; rutin tamat sesi: status/keputusan/isu terbuka dikemas kini, branch remote lapuk di-prune. Tiada kerja belum-commit.
