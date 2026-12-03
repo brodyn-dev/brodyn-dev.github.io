@@ -51,6 +51,15 @@
 <div class="projects">
 
 <article class="project"><div class="project-body">
+<h3>Local-First Financial Tracker</h3>
+<ul class="tech"><li>Python</li><li>pandas</li><li>pdfplumber</li><li>Docker</li><li>Claude Code</li></ul>
+<p>A personal finance tracker that runs on my own PC: it reads bank, e-wallet and investment statements, categorises every transaction and builds a static dashboard.</p>
+<details><summary>Read project overview</summary><p><strong>What it does.</strong> Statements and receipts go in; a single ledger (CSV) and a single category file (JSON) come out, with no database. It removes duplicates and self-transfers across sources, and shows the reason for each match so it can be checked. The dashboard has Overview, Monthly, Yearly, Net Worth and Tax pages, in English and Bahasa Melayu.</p><p><strong>Malaysia-specific design.</strong> Categories follow LHDN income tax reliefs first, so the Tax page can show a relief checklist and receipt reminders. These are record-keeping hints from public LHDN pages, not tax advice.</p><p><strong>Reliability.</strong> Every statement parser must pass a balance tally check (opening balance plus or minus transactions equals closing balance) or the file is rejected. This stops silent parsing errors from reaching the ledger.</p><p><strong>How it is built.</strong> Python scripts generate the dashboard as static HTML, served locally with nginx in Docker. The workflow is designed to be driven by Claude Code, which writes parsers for new banks and categorises transactions.</p><p><strong>Privacy.</strong> My working version holds real personal financial records and is not public. Data stays on the local machine and is excluded from git. The public template contains no personal data and includes a demo-data generator so it can be tried in about two minutes.</p></details>
+<p class="status">In personal use &middot; public template available</p>
+<div class="actions"><a class="button" href="https://github.com/brodyn-dev/financial-tracker-template" target="_blank" rel="noopener noreferrer">View template on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></div>
+</div></article>
+
+<article class="project"><div class="project-body">
 <h3>Personal Training Log Dashboard</h3>
 <ul class="tech"><li>Docker</li><li>Self-hosted</li><li>Cloudflare Tunnel</li></ul>
 <p>A self-hosted training dashboard that turns years of Strava activity history into one place to review progress, routes and gear.</p>
@@ -161,7 +170,7 @@
 <div class="footer-grid">
 <div class="footer-brand"><a class="brand" href="#top" aria-label="Brodyn home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-text"><b>BRODYN</b></span></a><p>Business Intelligence &amp; Digital Solutions, independently operated by Hafizz in Malaysia.</p></div>
 <div><h3>Explore</h3><ul class="footer-links"><li><a href="#top">Home</a></li><li><a href="#services">Services</a></li><li><a href="#work">Portfolio</a></li><li><a href="#skills">Skills</a></li><li><a href="#about">About</a></li><li><a href="#credentials">Credentials</a></li><li><a href="#contact">Contact</a></li></ul></div>
-<div><h3>Selected projects</h3><ul class="footer-links"><li><a href="https://metrain.brodynhq.com" target="_blank" rel="noopener noreferrer">Personal Training Log Dashboard</a></li><li><a href="https://mebooksv2.vercel.app" target="_blank" rel="noopener noreferrer">MeBooks Reading Tracker</a></li><li><a href="malaysia-labour-market.html">Malaysia Labour Market Intelligence</a></li><li><a href="https://app.powerbi.com/view?r=eyJrIjoiMTdkZWMxNzEtMDdmMC00MTY0LWEzZDEtYjRiYjQwNDViMjVlIiwidCI6ImM4NjhmMmQ4LTllNmYtNDYxYy05MTQwLWY2NTFiYmU3MTFkNiJ9" target="_blank" rel="noopener noreferrer">Open Power BI report</a></li></ul></div>
+<div><h3>Selected projects</h3><ul class="footer-links"><li><a href="https://github.com/brodyn-dev/financial-tracker-template" target="_blank" rel="noopener noreferrer">Local-First Financial Tracker (template)</a></li><li><a href="https://metrain.brodynhq.com" target="_blank" rel="noopener noreferrer">Personal Training Log Dashboard</a></li><li><a href="https://mebooksv2.vercel.app" target="_blank" rel="noopener noreferrer">MeBooks Reading Tracker</a></li><li><a href="malaysia-labour-market.html">Malaysia Labour Market Intelligence</a></li><li><a href="https://app.powerbi.com/view?r=eyJrIjoiMTdkZWMxNzEtMDdmMC00MTY0LWEzZDEtYjRiYjQwNDViMjVlIiwidCI6ImM4NjhmMmQ4LTllNmYtNDYxYy05MTQwLWY2NTFiYmU3MTFkNiJ9" target="_blank" rel="noopener noreferrer">Open Power BI report</a></li></ul></div>
 </div>
 <div class="footer-bottom"><span>&copy; 2026 Brodyn Enterprise.</span><a href="#top">Back to top</a></div>
 </div></footer>
