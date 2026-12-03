@@ -21,6 +21,10 @@
 
 ## Log Round (terbaru atas)
 
+## 2026-12-03 — Hero kanan: kad data Labour Market → 3 mini-card projek (PR #21)
+
+User rasa kad statistik Labour Market (hero kanan) kurang menarik: duplikat dengan portfolio & terlalu sempit untuk hero. Pilih idea #2: panel navy kekal, isi baru "Built, shipped, explained." dengan 3 mini-card yang link ke bukti sebenar — Financial Tracker (template public GitHub), Labour Market (case study), MeBooks (app live). Training Log & BMS tak dipakai: Training Log papar data peribadi, BMS tiada demo. Tiada JS (CSP `script-src 'none'`). CSS lama kad data (`.metrics/.bar/.legend` dll) dibuang. Verified desktop 1440 & mobile 375, tiada overflow. Nota: pelayar boleh cache `site.css` lama — hard reload bila preview.
+
 ## 2026-12-03 — Tambah projek "Local-First Financial Tracker" ke Selected work (PR #20)
 
 Projek sumber: folder projek lokal Financial tracker (repo private, **data kewangan peribadi sebenar**). Card di depan (terbaru dulu), link **hanya** ke template public `brodyn-dev/financial-tracker-template` (sanitised, demo data, MIT). Repo private tak di-link; tiada screenshot dashboard sebenar, tiada angka/IC/TIN/majikan. Copy declare jelas: versi kerja tak public, data kekal local, workflow direka untuk Claude Code. Footer 'Selected projects' pun ditambah.
