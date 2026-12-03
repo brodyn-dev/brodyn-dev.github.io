@@ -4,7 +4,7 @@
 
 - Branch `main`, bersih, sync dengan `origin/main`. Live di brodynhq.com. Repo **public**, `main` ada branch protection (PR diperlukan, admin boleh bypass).
 - Tema: Blueprint "whiteprint" (terang) — PR #14. Hero kanan: 3 mini-card projek — PR #21.
-- Selected work: 8 card (terbaru di depan: Financial Tracker, Training Log, MeBooks, ...). `LICENSE` = all rights reserved.
+- Selected work: 8 card (terbaru di depan: Financial Tracker, Training Log, MeBooks, ...). `LICENSE` = all rights reserved. Training Log link ke demo rasmi Dreeve (PR #23).
 - Git lokal repo ni guna emel noreply GitHub (privacy emel hidup; emel sebenar akan ditolak GH007).
 
 ## Keputusan tetap
@@ -16,6 +16,7 @@
 - Repo kekal public (Pages free perlukan public). Lesen: all rights reserved (pilihan A).
 - Projek perniagaan persendirian/keluarga: perihalan generik sahaja (tiada nama syarikat/keluarga/produk khusus).
 - Projek ada data peribadi (Financial Tracker): link hanya template public, tiada screenshot/angka sebenar.
+- Instance peribadi (data sebenar) tak dilink awam; bila link ke demo pihak lain, copy mesti declare itu demo rasmi.
 - Tiada JavaScript (CSP `script-src 'none'`); kad/hero mesti HTML/CSS tulen.
 
 ## Isu terbuka
@@ -24,9 +25,14 @@
 |---|---|
 | Slot kosong grid Selected work | 8 card = 1 slot kosong baris akhir di desktop 3-lajur (genap di 2-lajur/mobile). Belum dibaiki |
 | Nama syarikat lama dalam git history | Commit lama kekal terdedah; tulis semula history tak disyorkan |
+| `metrain.brodynhq.com` masih hidup bila PC on | Tindakan user: letak Cloudflare Access (Allow → emel sendiri, One-time PIN) atau matikan tunnel; uji dalam incognito |
 | Halaman case study Financial Tracker | Idea belum dibuat (guna demo-data dari template) |
 
 ## Log Round (terbaru atas)
+
+## 2026-12-03 — Tamat sesi (ketiga)
+
+PR #22 (buang nama syarikat) & #23 (demo Dreeve) merged. User diberi panduan Cloudflare Access untuk `metrain.brodynhq.com` (belum dilaksana, setting Cloudflare user). Tiada kerja belum-commit.
 
 ## 2026-12-03 — Training Log: link tukar ke demo rasmi Dreeve (PR #23)
 
