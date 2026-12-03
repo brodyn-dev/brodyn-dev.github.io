@@ -21,6 +21,10 @@
 
 ## Log Round (terbaru atas)
 
+## 2026-12-03 — Buang nama syarikat & sebutan family business dari card Vending (PR #22)
+
+User: tajuk card guna nama syarikat sebenar dan tak patut terdedah; kaitan family business pun tak perlu disebut. Card ditukar kepada "Vending Business Analytics", "detergent" dibuang (kurangkan risiko kenal pasti), status jadi "Practice project (summary only)". Peraturan tetap: jangan sebut nama syarikat/keluarga/jenis produk khusus bagi projek perniagaan persendirian. Nota: nama lama masih ada dalam git history awam (commit lama) — tak ditulis semula (merosakkan history).
+
 ## 2026-12-03 — Hero kanan: kad data Labour Market → 3 mini-card projek (PR #21)
 
 User rasa kad statistik Labour Market (hero kanan) kurang menarik: duplikat dengan portfolio & terlalu sempit untuk hero. Pilih idea #2: panel navy kekal, isi baru "Built, shipped, explained." dengan 3 mini-card yang link ke bukti sebenar — Financial Tracker (template public GitHub), Labour Market (case study), MeBooks (app live). Training Log & BMS tak dipakai: Training Log papar data peribadi, BMS tiada demo. Tiada JS (CSP `script-src 'none'`). CSS lama kad data (`.metrics/.bar/.legend` dll) dibuang. Verified desktop 1440 & mobile 375, tiada overflow. Nota: pelayar boleh cache `site.css` lama — hard reload bila preview.

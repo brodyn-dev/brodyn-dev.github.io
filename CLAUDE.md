@@ -34,3 +34,4 @@ GitHub Pages serve terus dari branch `main` (takde GitHub Actions workflow) — 
 - Jangan sebut nama laman rujukan visual dalam commit, PR atau dokumentasi.
 - Jangan invent fakta/testimoni/logo klien. Card projek mesti jujur (contoh: fork = declare "customized open-source").
 - Contrast min 4.5:1 (WCAG AA); ukur betul, bukan agak.
+- Projek perniagaan persendirian/keluarga: jangan sebut nama syarikat, kaitan keluarga atau jenis produk khusus dalam copy atau dokumentasi. Guna perihalan generik.
