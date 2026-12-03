@@ -21,6 +21,10 @@
 
 ## Log Round (terbaru atas)
 
+## 2026-12-03 — Kemas repo untuk paparan public (branch `chore/tidy-public-repo`)
+
+User putuskan kekal repo **public** (Pages free perlukan public; HTML site memang boleh dilihat sesiapa). Semak keselamatan: tiada secret/PII dalam fail atau history, secret scanning ON, branch protection `main` dihidupkan (PR required, 0 approval, admin bypass). Kemas: README ditulis semula (draf lama rujuk branch/workflow yang dah tak wujud), `.claude/launch.json` di-untrack + gitignore, topics & homepage repo diset. Belum: privacy emel GitHub (setting akaun user).
+
 ## 2026-12-03 — Tamat sesi: kemas CLAUDE.md & PROGRESS.md
 
 Tambah Status/Keputusan/Isu terbuka di atas PROGRESS.md; CLAUDE.md dikemas (peta fail tokens/base, `theme-monochrome.css` tak linked, peraturan visual PR/grid/rahsia rujukan). Tiada perubahan kod.
