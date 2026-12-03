@@ -18,7 +18,8 @@ GitHub Pages serve terus dari branch `main` (takde GitHub Actions workflow) — 
 - `assets/theme-monochrome.css` — **tak di-link lagi** (di-unlink semasa redesign PR #11), fail dikekalkan je. Jangan link balik tanpa sebab.
 - `assets/credentials/*.pdf` — sijil yang privacy-edited (surname redacted) — jangan upload sijil asli/belum redacted
 - `CNAME`, `robots.txt`, `sitemap.xml` — jangan tukar melainkan diminta
-- `README.md` — dokumentasi asal projek (preview/publish workflow)
+- `README.md` — muka depan repo (public): tech, struktur, cara run lokal, workflow PR. Kekalkan profesional.
+- `.claude/` — config preview lokal, di-gitignore (tak ditrack).
 - `_old-drafts/` — arkib draf/export lama (zip & folder extract versi sebelum ni), **tak ditrack git** (.gitignore). Boleh padam bila dah confirm tak perlu.
 
 ## Peraturan kerja
