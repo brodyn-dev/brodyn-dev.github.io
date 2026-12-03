@@ -21,6 +21,12 @@
 
 ## Log Round (terbaru atas)
 
+## 2026-12-03 — Tambah projek "Local-First Financial Tracker" ke Selected work (PR #20)
+
+Projek sumber: folder projek lokal Financial tracker (repo private, **data kewangan peribadi sebenar**). Card di depan (terbaru dulu), link **hanya** ke template public `brodyn-dev/financial-tracker-template` (sanitised, demo data, MIT). Repo private tak di-link; tiada screenshot dashboard sebenar, tiada angka/IC/TIN/majikan. Copy declare jelas: versi kerja tak public, data kekal local, workflow direka untuk Claude Code. Footer 'Selected projects' pun ditambah.
+
+Nota: 8 card = 2-lajur genap, tapi 3-lajur desktop tinggal 1 slot kosong baris akhir (sama isu lama). Belum dibaiki; 9 card akan genap.
+
 ## 2026-12-03 — Tambah LICENSE "All rights reserved" (pilihan A)
 
 User pilih lesen proprietari (bukan MIT) sebab kandungan repo peribadi (sijil, screenshot dashboard, copy). Fail `LICENSE` ditambah, README & CLAUDE.md rujuk dia. Privacy emel GitHub dah diset user.
