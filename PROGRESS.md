@@ -2,9 +2,10 @@
 
 ## Status semasa (2026-12-03)
 
-- Branch `main`, bersih, sync dengan `origin/main`. Live di brodynhq.com.
-- Tema: Blueprint "whiteprint" (terang) — PR #14. Layout: redesign PR #11.
-- Selected work: 6 card + Personal Training Log Dashboard di depan (PR #15, #17).
+- Branch `main`, bersih, sync dengan `origin/main`. Live di brodynhq.com. Repo **public**, `main` ada branch protection (PR diperlukan, admin boleh bypass).
+- Tema: Blueprint "whiteprint" (terang) — PR #14. Hero kanan: 3 mini-card projek — PR #21.
+- Selected work: 8 card (terbaru di depan: Financial Tracker, Training Log, MeBooks, ...). `LICENSE` = all rights reserved.
+- Git lokal repo ni guna emel noreply GitHub (privacy emel hidup; emel sebenar akan ditolak GH007).
 
 ## Keputusan tetap
 
@@ -12,14 +13,24 @@
 - `theme-monochrome.css` tak di-link; fail dikekalkan.
 - Card fork open-source mesti declare "customized open-source".
 - Visual besar = branch + PR. Nama laman rujukan visual tak didedahkan.
+- Repo kekal public (Pages free perlukan public). Lesen: all rights reserved (pilihan A).
+- Projek perniagaan persendirian/keluarga: perihalan generik sahaja (tiada nama syarikat/keluarga/produk khusus).
+- Projek ada data peribadi (Financial Tracker): link hanya template public, tiada screenshot/angka sebenar.
+- Tiada JavaScript (CSP `script-src 'none'`); kad/hero mesti HTML/CSS tulen.
 
 ## Isu terbuka
 
 | Isu | Nota |
 |---|---|
-| Tiada | Tiada isu terbuka dicatat |
+| Slot kosong grid Selected work | 8 card = 1 slot kosong baris akhir di desktop 3-lajur (genap di 2-lajur/mobile). Belum dibaiki |
+| Nama syarikat lama dalam git history | Commit lama kekal terdedah; tulis semula history tak disyorkan |
+| Halaman case study Financial Tracker | Idea belum dibuat (guna demo-data dari template) |
 
 ## Log Round (terbaru atas)
+
+## 2026-12-03 — Tamat sesi (kedua)
+
+PR #18-#22 merged; rutin tamat sesi: status/keputusan/isu terbuka dikemas kini, branch remote lapuk di-prune. Tiada kerja belum-commit.
 
 ## 2026-12-03 — Buang nama syarikat & sebutan family business dari card Vending (PR #22)
 
