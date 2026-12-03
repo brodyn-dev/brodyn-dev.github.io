@@ -21,6 +21,10 @@
 
 ## Log Round (terbaru atas)
 
+## 2026-12-03 — Tambah LICENSE "All rights reserved" (pilihan A)
+
+User pilih lesen proprietari (bukan MIT) sebab kandungan repo peribadi (sijil, screenshot dashboard, copy). Fail `LICENSE` ditambah, README & CLAUDE.md rujuk dia. Privacy emel GitHub dah diset user.
+
 ## 2026-12-03 — Kemas repo untuk paparan public (branch `chore/tidy-public-repo`)
 
 User putuskan kekal repo **public** (Pages free perlukan public; HTML site memang boleh dilihat sesiapa). Semak keselamatan: tiada secret/PII dalam fail atau history, secret scanning ON, branch protection `main` dihidupkan (PR required, 0 approval, admin bypass). Kemas: README ditulis semula (draf lama rujuk branch/workflow yang dah tak wujud), `.claude/launch.json` di-untrack + gitignore, topics & homepage repo diset. Belum: privacy emel GitHub (setting akaun user).
