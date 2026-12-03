@@ -1,5 +1,30 @@
 # Progress Log
 
+## Status semasa (2026-12-03)
+
+- Branch `main`, bersih, sync dengan `origin/main`. Live di brodynhq.com.
+- Tema: Blueprint "whiteprint" (terang) — PR #14. Layout: redesign PR #11.
+- Selected work: 6 card + Personal Training Log Dashboard di depan (PR #15, #17).
+
+## Keputusan tetap
+
+- About: tak justify; guna `margin-bottom` antara perenggan (PR #16).
+- `theme-monochrome.css` tak di-link; fail dikekalkan.
+- Card fork open-source mesti declare "customized open-source".
+- Visual besar = branch + PR. Nama laman rujukan visual tak didedahkan.
+
+## Isu terbuka
+
+| Isu | Nota |
+|---|---|
+| Tiada | Tiada isu terbuka dicatat |
+
+## Log Round (terbaru atas)
+
+## 2026-12-03 — Tamat sesi: kemas CLAUDE.md & PROGRESS.md
+
+Tambah Status/Keputusan/Isu terbuka di atas PROGRESS.md; CLAUDE.md dikemas (peta fail tokens/base, `theme-monochrome.css` tak linked, peraturan visual PR/grid/rahsia rujukan). Tiada perubahan kod.
+
 ## 2026-11-25 — Fix spacing section About + susun semula Selected work (PR #16, #17 merged)
 
 User tanya kenapa perenggan dalam "The person behind Brodyn" (section About) tak justify dan nampak bersambung/kurang jelas. Punca: `p{margin:0}` reset global dalam `base.css` + `.about p{margin-top:0}` buang semua jarak vertical antara perenggan — bukan sebab justify tiada. Keputusan: **tak** justify (risiko word-spacing tak sekata/"rivers" pada lajur sempit ~500px, terutama tanpa `hyphens:auto`), sebaliknya tambah `margin-bottom:var(--space-md)` kat `.about p` untuk pisahkan perenggan dengan jelas. Branch `fix/about-paragraph-spacing`, PR #16.

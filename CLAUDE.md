@@ -13,8 +13,9 @@ GitHub Pages serve terus dari branch `main` (takde GitHub Actions workflow) — 
 
 - `index.html` — homepage (hero, services, portfolio/work, skills, about, credentials, contact)
 - `malaysia-labour-market.html` — case study page (kongsi stylesheet + nav dengan index)
-- `assets/site.css` — shared stylesheet (navy/blue identity, accessibility skip link, reduced-motion support)
-- `assets/theme-monochrome.css` — theme tambahan
+- `assets/tokens.css` + `assets/base.css` — design tokens & reset (Hallmark)
+- `assets/site.css` — shared stylesheet (tema Blueprint "whiteprint": terang, radius 0, keyline; skip link, reduced-motion)
+- `assets/theme-monochrome.css` — **tak di-link lagi** (di-unlink semasa redesign PR #11), fail dikekalkan je. Jangan link balik tanpa sebab.
 - `assets/credentials/*.pdf` — sijil yang privacy-edited (surname redacted) — jangan upload sijil asli/belum redacted
 - `CNAME`, `robots.txt`, `sitemap.xml` — jangan tukar melainkan diminta
 - `README.md` — dokumentasi asal projek (preview/publish workflow)
@@ -26,3 +27,8 @@ GitHub Pages serve terus dari branch `main` (takde GitHub Actions workflow) — 
 - Jangan ubah `CNAME` kecuali diminta — ubah ni boleh rosakkan domain brodynhq.com.
 - Sijil dalam `assets/credentials/` mesti kekal privacy-edited (surname redacted, metadata dibuang). Jangan replace dengan versi asal.
 - Commit message boleh guna Bahasa Melayu (ikut history sedia ada) atau English — tengok konteks.
+- Perubahan visual besar (tema, layout) **mesti** branch + PR — push direct ke `main` pernah di-block classifier.
+- Lepas fix visual, check grid di beberapa lebar (mobile, 2-lajur, 3-lajur desktop) — isu slot kosong hanya nampak di desktop lebar.
+- Jangan sebut nama laman rujukan visual dalam commit, PR atau dokumentasi.
+- Jangan invent fakta/testimoni/logo klien. Card projek mesti jujur (contoh: fork = declare "customized open-source").
+- Contrast min 4.5:1 (WCAG AA); ukur betul, bukan agak.
