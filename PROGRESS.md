@@ -27,7 +27,7 @@
 | Redesign v2 belum merge | Branch `redesign/drafting-sheet-v2` commit lokal; belum push/PR. Site live masih versi lama |
 | Nama syarikat lama dalam git history | Commit lama kekal terdedah; tulis semula history tak disyorkan |
 | `metrain.brodynhq.com` masih hidup bila PC on | Tindakan user: letak Cloudflare Access (Allow → emel sendiri, One-time PIN) atau matikan tunnel; uji dalam incognito |
-| Sitemap | `financial-tracker.html` belum dalam `sitemap.xml` (tunggu user setuju) |
+| Search Console | `financial-tracker.html` sudah dalam `sitemap.xml`. Tindakan user: selepas merge, submit semula sitemap / Request indexing di Search Console |
 
 ## Log Round (terbaru atas)
 
@@ -37,7 +37,7 @@ Baca projek sumber (PROGRESS/CLAUDE, folder `video/`, README template awam). Vid
 
 - `financial-tracker.html` baru (hero dua lajur dengan video dalam bingkai telefon, transkrip adegan `<details>`, masalah, cara kerja, halaman dashboard, keputusan reka bentuk, privasi & had). Semua fakta dari README awam; **tiada angka/data peribadi** (ledger, net worth, runway, nama bank sebenar tak disebut).
 - Homepage: card Financial Tracker guna poster + butang utama "Watch the demo" (link GitHub template jadi pautan kedua); mini-card hero & footer ikut sama.
-- Belum: `sitemap.xml` tak ditambah halaman baru (peraturan: jangan tukar melainkan diminta). Isu #4 (case study Financial Tracker) selesai.
+- `sitemap.xml`: `financial-tracker.html` ditambah atas permintaan user (index Google). Isu #4 (case study Financial Tracker) selesai.
 
 ## 2026-12-15 — Redesign "drafting sheet v2" (branch `redesign/drafting-sheet-v2`, belum PR)
 
