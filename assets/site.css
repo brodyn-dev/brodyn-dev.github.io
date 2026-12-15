@@ -118,6 +118,7 @@
 .plate:has(img)::before { display: none; }
 .plate img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .plate a { position: absolute; inset: 0; display: block; }
+.plate img.poster { object-position: 50% 42%; }
 .card:nth-child(2n) .plate { --hx: 0%; --hy: 100%; }
 .card:nth-child(3n) .plate { --hx: 80%; --hy: 0%; }
 .card:nth-child(4n) .plate { --hx: 20%; --hy: 10%; }
@@ -221,6 +222,15 @@ details[open] > summary::after { content: "\2212"; }
 .findings article { background: #fff; padding: var(--space-lg); display: grid; gap: var(--space-sm); align-content: start; }
 .findings strong { font-size: 2.25rem; font-weight: 500; line-height: 1; letter-spacing: -0.04em; color: var(--ink); font-variant-numeric: tabular-nums; }
 .findings p { font-size: var(--text-sm); }
+.case-hero .in.vid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+.phone { margin: 0; width: 100%; max-width: 340px; justify-self: end; background: var(--night-2); border: 1px solid var(--night-rule); padding: 12px; }
+.phone video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: var(--night); }
+.phone figcaption { font: 400 var(--text-xs)/1.5 var(--font-mono); color: var(--on-night-muted); margin-top: var(--space-sm); }
+.transcript { margin-top: var(--space-sm); font-size: var(--text-sm); }
+.transcript summary { color: var(--on-night); }
+.transcript ol { margin: var(--space-sm) 0 0; padding-left: 1.25em; list-style: decimal; color: var(--on-night-muted); display: grid; gap: 4px; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: var(--space-lg); }
+.facts li { font: 400 var(--text-xs)/1.2 var(--font-mono); color: var(--on-night-muted); border: 1px solid var(--night-rule); padding: 6px 10px; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 85rem) {
@@ -231,7 +241,8 @@ details[open] > summary::after { content: "\2212"; }
   .t-head { min-height: 0; }
 }
 @media (max-width: 62rem) {
-  .head.split, .about, .case, .cta { grid-template-columns: minmax(0, 1fr); }
+  .head.split, .about, .case, .cta, .case-hero .in.vid { grid-template-columns: minmax(0, 1fr); }
+  .phone { justify-self: start; max-width: 300px; }
   .cta { align-items: start; }
   .skill-grid { grid-template-columns: minmax(0, 1fr); }
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
