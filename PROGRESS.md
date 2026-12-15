@@ -31,6 +31,10 @@
 
 ## Log Round (terbaru atas)
 
+## 2026-12-15 — Buang nama peribadi dari website (branch `chore/remove-personal-name`, PR #26)
+
+User: nama tak perlu disebut di website. Dibuang dari copy `index.html` (meta description, og, pill hero, About, Credentials, footer), footer halaman case study, README, CLAUDE.md, PROGRESS.md. Baki yang tak boleh diubah tanpa tindakan user: URL repo `hafizz-training-log` (link GitHub, perlu rename repo), dan nama dalam PDF sijil (sudah surname-redacted, nama pertama mungkin ada).
+
 ## 2026-12-15 — Halaman case study Financial Tracker + video demo (branch `feature/financial-tracker-case-study`)
 
 Baca projek sumber (PROGRESS/CLAUDE, folder `video/`, README template awam). Video demo 33s (9:16, **data rekaan**: Demo Bank/Demo eWallet, semua frame disemak) sudah awam di repo template; salinan di sini di-encode semula 720p (2.5 MB, `assets/media/financial-tracker-demo.mp4`) + poster frame (`financial-tracker-poster.jpg`). Self-host sebab CSP `default-src 'self'`; `preload="none"` supaya tak makan data sebelum ditekan.
@@ -98,7 +102,7 @@ Kedua-dua PR di-merge terus (`gh pr merge --merge --delete-branch`), local `main
 
 ## 2026-11-25 — Tambah projek "Personal Training Log Dashboard" ke Selected work
 
-User (hafizz) tanya boleh tambah showcase projek GitHub terbaru dia dalam portfolio. Dicari guna `gh repo list brodyn-dev` — jumpa `hafizz-training-log` (public). Check `gh api repos/.../commits` dan repo metadata dulu sebelum tulis apa-apa copy: repo ni **fork** dari `dreeveapp/dreeve` (projek open-source self-hosted fitness dashboard, dulu nama "Statistics for Strava"), **bukan** app yang dibina dari kosong oleh hafizz. Kerja sebenar hafizz: deploy Docker + Cloudflare Tunnel (`metrain.brodynhq.com`), import backlog Strava (876 aktiviti), retheme penuh (warna moss, font, logo), beberapa bug fix UI (theme toggle sync, OG image dashboard, table width widget).
+User tanya boleh tambah showcase projek GitHub terbaru dia dalam portfolio. Dicari guna `gh repo list brodyn-dev` — jumpa `hafizz-training-log` (public). Check `gh api repos/.../commits` dan repo metadata dulu sebelum tulis apa-apa copy: repo ni **fork** dari `dreeveapp/dreeve` (projek open-source self-hosted fitness dashboard, dulu nama "Statistics for Strava"), **bukan** app yang dibina dari kosong oleh user. Kerja sebenar user: deploy Docker + Cloudflare Tunnel (`metrain.brodynhq.com`), import backlog Strava (876 aktiviti), retheme penuh (warna moss, font, logo), beberapa bug fix UI (theme toggle sync, OG image dashboard, table width widget).
 
 **Keputusan (confirm dengan user guna AskUserQuestion):** (1) link live dashboard terus (`https://metrain.brodynhq.com`) dalam card, walaupun dashboard tu papar data fitness peribadi sebenar (nama, rupa lokasi lari/basikal) — user dah confirm ok; (2) copy explicitly declare ia "self-hosted & customized open-source app", bukan claim "built from scratch" — supaya jujur, sebab semua card lain dalam Selected work describe app yang dibina sendiri (React/Power BI/dsb).
 
