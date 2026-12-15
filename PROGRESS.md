@@ -23,12 +23,24 @@
 
 | Isu | Nota |
 |---|---|
-| Slot kosong grid Selected work | 8 card = 1 slot kosong baris akhir di desktop 3-lajur (genap di 2-lajur/mobile). Belum dibaiki |
+| Slot kosong grid Selected work | Selesai dalam redesign v2 (grid 4-lajur, 8 card genap). Perlu semak semula kalau card ditambah (kekalkan gandaan 4) |
+| Redesign v2 belum merge | Branch `redesign/drafting-sheet-v2` commit lokal; belum push/PR. Site live masih versi lama |
 | Nama syarikat lama dalam git history | Commit lama kekal terdedah; tulis semula history tak disyorkan |
 | `metrain.brodynhq.com` masih hidup bila PC on | Tindakan user: letak Cloudflare Access (Allow → emel sendiri, One-time PIN) atau matikan tunnel; uji dalam incognito |
 | Halaman case study Financial Tracker | Idea belum dibuat (guna demo-data dari template) |
 
 ## Log Round (terbaru atas)
+
+## 2026-12-15 — Redesign "drafting sheet v2" (branch `redesign/drafting-sheet-v2`, belum PR)
+
+User bagi rujukan visual luar (case study SaaS: hero gelap bertitik, tajuk dua-tona, label mono bertanda ■, margin berhatch + garis panduan putus-putus, carta Gantt, pokok IA, meter tick, bracket sudut). Diterjemah ke BRODYN tanpa salin angka/klien rekaan.
+
+- **Sistem:** `tokens.css`, `base.css`, `site.css` ditulis semula. Palet: Light #FFF/#E6EAF2/#C6D0E2, Dark #2E3A52/#0D111A, teal #2DD4BF (fill sahaja, tak pernah teks atas terang). Contrast diukur: body 11.4, muted 7.1, dim 5.7 (4.7 atas paper-2), on-dark muted 9.0. Font kekal system stack (CSP `font-src 'self'`, tiada build step). Tekstur halftone = CSS radial-gradient + mask.
+- **Layout:** header & hero gelap (tajuk dua-tona, tetingkap "Selected work" 3 mini-card menindih ke bawah); Workflow jadi tangga 5 langkah (ganti senarai 5 lajur); Selected work grid 4-lajur (8 card = genap 4/2/1, **isu slot kosong grid selesai**) + papan status meter tick (4 live/in use/published, 3 in development, 1 summary only, dikira dari card sebenar); Services jadi pokok (akar BRODYN → 6 lajur, skop kini nampak terus, `<details>` dibuang); Skills 2×2 bracket sudut; Credentials senarai terbuka; Contact band gelap.
+- **Copy:** fakta/link/PDF/id dikekalkan; heading ditulis semula ikut no-ai-slop (dua-tona: ayat pertama jelas, sambungan dim). Penerangan 5 langkah workflow diambil dari skop servis sedia ada, tiada klaim baru. Tiada FAQ/testimoni/logo/metrik rekaan ditambah (rujukan ada, BRODYN tiada bahan sebenar).
+- **Halaman case study:** markup ditulis semula guna sistem sama, semua teks asal kekal.
+- **Semak:** 1440 / 820 / 375 tiada overflow mendatar, tiada ralat console. Header sticky hanya >=62rem (mobile static supaya tak makan skrin).
+- Nama laman rujukan tak disebut di mana-mana (peraturan tetap).
 
 ## 2026-12-03 — Tamat sesi (ketiga)
 

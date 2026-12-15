@@ -13,8 +13,8 @@ GitHub Pages serve terus dari branch `main` (takde GitHub Actions workflow) — 
 
 - `index.html` — homepage (hero, services, portfolio/work, skills, about, credentials, contact)
 - `malaysia-labour-market.html` — case study page (kongsi stylesheet + nav dengan index)
-- `assets/tokens.css` + `assets/base.css` — design tokens & reset (Hallmark)
-- `assets/site.css` — shared stylesheet (tema Blueprint "whiteprint": terang, radius 0, keyline; skip link, reduced-motion)
+- `assets/tokens.css` + `assets/base.css` — design tokens & reset
+- `assets/site.css` — shared stylesheet (sistem "drafting sheet" v2: hero & contact gelap, badan terang, margin berhatch, radius 0, keyline, label mono, tajuk dua-tona; skip link, reduced-motion). Tekstur titik = CSS gradient sebab CSP `img-src 'self'`
 - `assets/theme-monochrome.css` — **tak di-link lagi** (di-unlink semasa redesign PR #11), fail dikekalkan je. Jangan link balik tanpa sebab.
 - `assets/credentials/*.pdf` — sijil yang privacy-edited (surname redacted) — jangan upload sijil asli/belum redacted
 - `LICENSE` — all rights reserved (keputusan user; jangan tukar ke MIT/open tanpa diminta)
