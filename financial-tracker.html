@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; frame-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<title>Local-First Financial Tracker | Brodyn</title>
+<meta name="description" content="A personal finance dashboard for Malaysia that runs on your own PC. Statements in, categorised dashboard out, with LHDN tax-relief categories. 33-second demo with fake data.">
+<meta name="theme-color" content="#0d111a">
+<link rel="canonical" href="https://brodynhq.com/financial-tracker.html">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body id="top"><a class="skip" href="#main">Skip to content</a>
+<div class="sheet">
+
+<header class="site-header dark"><div class="in bar">
+<a class="brand" href="index.html#top" aria-label="Brodyn home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-text"><b>BRODYN</b><small>Business Intelligence &amp; Digital Solutions</small></span></a>
+<nav class="links" aria-label="Main navigation"><a href="index.html#top">Home</a><a href="index.html#services">Services</a><a href="index.html#work">Portfolio</a><a href="index.html#skills">Skills</a><a href="index.html#about">About</a><a href="index.html#credentials">Credentials</a></nav>
+<a class="btn light sm" href="index.html#contact">Contact <span aria-hidden="true">&crarr;</span></a>
+</div></header>
+
+<main id="main">
+
+<section class="case-hero dark"><div class="in vid">
+<div>
+<p class="label">Portfolio / Python / Personal finance</p>
+<h1>Local-First<br><span class="dim">Financial Tracker</span></h1>
+<p class="lead">Drop in bank, e-wallet and investment statements. Get one categorised dashboard that shows where the money went, with LHDN tax-relief categories first. It runs on your own PC.</p>
+<div class="actions"><a class="btn light" href="https://github.com/brodyn-dev/financial-tracker-template" target="_blank" rel="noopener noreferrer">View template on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a><a class="btn ghost" href="index.html#work">Back to projects</a></div>
+<ul class="facts"><li>Python</li><li>pandas</li><li>pdfplumber</li><li>Docker (optional)</li><li>Claude Code</li><li>MIT template</li></ul>
+</div>
+<figure class="phone">
+<video controls preload="none" playsinline width="720" height="1280" poster="assets/media/financial-tracker-poster.jpg" aria-describedby="vid-text"><source src="assets/media/financial-tracker-demo.mp4" type="video/mp4">Your browser cannot play this video. <a href="assets/media/financial-tracker-demo.mp4">Download the demo (MP4, 2.5 MB)</a>.</video>
+<figcaption>33-second demo with fake data. Press play for sound.</figcaption>
+<details class="transcript" id="vid-text"><summary>What the video shows</summary><ol><li>Where did my money go?</li><li>Drop in your statements: a bank PDF, an e-wallet PDF and a receipt photo.</li><li>Every account on one screen.</li><li>Tap any category to open its transactions.</li><li>Search that forgives symbols and spacing (7-e finds 7 e).</li><li>Net worth, with a month-end cash and wallets chart.</li><li>Tax season: your reliefs at a glance.</li><li>100% local, zero uploads.</li></ol></details>
+</figure>
+</div></section>
+
+<section class="section"><div class="in case">
+<div><p class="label">The problem</p><h2>Where did my money go?</h2></div>
+<div class="case-copy">
+<p>Money lives in many places: bank accounts, e-wallets, investments, EPF, a pay-later account and a pile of receipts. Each uses a different format, so there is never one true picture. The same spend gets counted twice, once as a receipt and once as a bank line. At tax time the receipts have to be found again.</p>
+<p>Generic budgeting apps do not know DuitNow QR, SPayLater, zakat or LHDN reliefs. This tracker is built around them.</p>
+</div>
+</div></section>
+
+<section class="section"><div class="in case">
+<div><p class="label">How it works</p><h2>Statements in, dashboard out</h2></div>
+<div class="case-copy">
+<ul class="cred">
+<li><span class="c-kind">01 &middot; Upload</span><div><h3>Drop in documents</h3><p>Bank, e-wallet, investment or EPF statements, and receipts. Use the Upload page or copy them into a folder.</p></div></li>
+<li><span class="c-kind">02 &middot; Process</span><div><h3>Read, categorise, de-duplicate</h3><p>Claude Code reads PDFs and images, identifies each document, categorises every line and removes duplicates across sources.</p></div></li>
+<li><span class="c-kind">03 &middot; See</span><div><h3>Open a static dashboard</h3><p>Plain HTML pages in English and Bahasa Melayu. No server is needed to read them.</p></div></li>
+</ul>
+<p><strong>Why the numbers can be trusted.</strong> Every statement parser must pass a balance check: opening balance plus or minus the transactions must equal the closing balance. If they do not tie, the file is rejected instead of being imported quietly. Every ledger row points back to its source document, and every duplicate decision can be inspected.</p>
+</div>
+</div></section>
+
+<section class="section"><div class="in case">
+<div><p class="label">The dashboard</p><h2>One question per page</h2></div>
+<div class="case-copy">
+<ul class="cred">
+<li><span class="c-kind">Overview</span><div><h3>Am I doing okay lately?</h3><p>Spending, income, net and savings rate, a 12-month trend and a category list. Click a category to open its transactions.</p></div></li>
+<li><span class="c-kind">Yearly &amp; Monthly</span><div><h3>Is spending trending up or down?</h3><p>Charts with a Y-axis and clear month labels, on a phone too.</p></div></li>
+<li><span class="c-kind">Transactions</span><div><h3>Where did that RM40 go?</h3><p>Forgiving search plus filters for category, date, direction and receipt status.</p></div></li>
+<li><span class="c-kind">Net Worth</span><div><h3>What am I actually worth?</h3><p>Assets minus liabilities, a trend, and runway: how many months reachable cash lasts without income.</p></div></li>
+<li><span class="c-kind">Tax</span><div><h3>What can I claim?</h3><p>Income-tax reliefs by year of assessment, the zakat rebate, and a filing pack that separates what is claimed with receipts from what is only potential.</p></div></li>
+<li><span class="c-kind">Upload</span><div><h3>How do I get my data in?</h3><p>Drag and drop. The pipeline takes over from there.</p></div></li>
+</ul>
+</div>
+</div></section>
+
+<section class="section"><div class="in case">
+<div><p class="label">Design decisions</p><h2>Built for Malaysian statements</h2></div>
+<div class="case-copy">
+<ul class="cred">
+<li><span class="c-kind">LHDN first</span><div><h3>Categories carry their relief tag</h3><p>Each category has its relief and cap, so the Tax page shows what every relief box needs and which receipts are missing.</p></div></li>
+<li><span class="c-kind">Receipts</span><div><h3>Matched one to one</h3><p>Receipts are matched to bank lines by amount, date and merchant.</p></div></li>
+<li><span class="c-kind">Split payments</span><div><h3>One payment, five orders, five rows</h3><p>A pay-later payment that covers several orders is split so each row has its own category. Nothing is counted twice.</p></div></li>
+<li><span class="c-kind">Cash basis</span><div><h3>Transfers are not expenses</h3><p>Paying a credit-card bill or topping up a wallet is a transfer, not a second expense.</p></div></li>
+<li><span class="c-kind">Audit trail</span><div><h3>Manual edits are logged</h3><p>Ledger changes are journaled with a reason, and backups run automatically.</p></div></li>
+</ul>
+</div>
+</div></section>
+
+<section class="section"><div class="in case">
+<div><p class="label">Privacy and limits</p><h2>Local by design</h2></div>
+<div class="case-copy">
+<p><strong>Privacy.</strong> Statements, ledger, tax papers and receipts stay on the PC and out of git. There is no account and no cloud, and the tracker does not connect to a bank: you download your own statements, so no credentials are shared. Phone access is optional, through a Cloudflare Tunnel protected by email login.</p>
+<p><strong>This page uses fake data.</strong> My working version holds real personal financial records and is not public. The video and the public template use generated demo data only.</p>
+<p><strong>Limits.</strong> Cash spending only appears if there is a receipt. A bank that is not supported yet needs a new parser, and every parser needs the balance check. Tax figures are a record-keeping guide based on public LHDN pages, not tax or financial advice.</p>
+<div class="actions"><a class="btn" href="https://github.com/brodyn-dev/financial-tracker-template" target="_blank" rel="noopener noreferrer">View template on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a><a class="btn line" href="mailto:admin@brodynhq.com?subject=Financial%20tracker%20question">Ask about it</a></div>
+</div>
+</div></section>
+
+</main>
+
+<footer class="site-footer"><div class="in">
+<div class="footer-bottom" style="border-top:0;padding-top:0"><span>&copy; 2026 Brodyn. Prepared by Hafizz.</span><a href="index.html">Brodyn home</a></div>
+</div></footer>
+
+</div>
+</body></html>
