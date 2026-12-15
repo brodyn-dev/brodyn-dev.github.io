@@ -1,35 +1,44 @@
 # Progress Log
 
-## Status semasa (2026-12-03)
+## Status semasa (2026-12-15)
 
 - Branch `main`, bersih, sync dengan `origin/main`. Live di brodynhq.com. Repo **public**, `main` ada branch protection (PR diperlukan, admin boleh bypass).
-- Tema: Blueprint "whiteprint" (terang) — PR #14. Hero kanan: 3 mini-card projek — PR #21.
-- Selected work: 8 card (terbaru di depan: Financial Tracker, Training Log, MeBooks, ...). `LICENSE` = all rights reserved. Training Log link ke demo rasmi Dreeve (PR #23).
+- Reka bentuk: "drafting sheet v2" (PR #24): header/hero/contact gelap, badan terang, margin berhatch, label mono, tajuk dua-tona. Halaman: `index.html`, `malaysia-labour-market.html`, `financial-tracker.html` (PR #25, video demo data rekaan di `assets/media/`).
+- Selected work: 8 card dalam grid 4-lajur (terbaru di depan: Financial Tracker, Training Log, MeBooks, ...). `LICENSE` = all rights reserved.
+- Nama peribadi tak disebut di copy website/dokumentasi (PR #26).
 - Git lokal repo ni guna emel noreply GitHub (privacy emel hidup; emel sebenar akan ditolak GH007).
 
 ## Keputusan tetap
 
-- About: tak justify; guna `margin-bottom` antara perenggan (PR #16).
+- About: tak justify; perenggan dipisah dengan jarak (`gap`).
 - `theme-monochrome.css` tak di-link; fail dikekalkan.
 - Card fork open-source mesti declare "customized open-source".
-- Visual besar = branch + PR. Nama laman rujukan visual tak didedahkan.
-- Repo kekal public (Pages free perlukan public). Lesen: all rights reserved (pilihan A).
+- Visual besar dan perubahan copy = branch + PR. Nama laman rujukan visual tak didedahkan.
+- Repo kekal public (Pages free perlukan public). Lesen: all rights reserved.
 - Projek perniagaan persendirian/keluarga: perihalan generik sahaja (tiada nama syarikat/keluarga/produk khusus).
-- Projek ada data peribadi (Financial Tracker): link hanya template public, tiada screenshot/angka sebenar.
+- Financial Tracker: hanya data rekaan (video, poster, template public). Tiada screenshot/angka/nama bank sebenar dari ledger peribadi.
 - Instance peribadi (data sebenar) tak dilink awam; bila link ke demo pihak lain, copy mesti declare itu demo rasmi.
-- Tiada JavaScript (CSP `script-src 'none'`); kad/hero mesti HTML/CSS tulen.
+- Tiada JavaScript (CSP `script-src 'none'`); kad/hero mesti HTML/CSS tulen. Tekstur titik = CSS gradient; font = system stack (CSP `font-src 'self'`).
+- Contrast min 4.5:1, diukur. Tiada metrik/testimoni/logo klien rekaan.
+- Nama peribadi tak disebut dalam copy website.
 
 ## Isu terbuka
 
 | Isu | Nota |
 |---|---|
-| Slot kosong grid Selected work | Selesai dalam redesign v2 (grid 4-lajur, 8 card genap). Perlu semak semula kalau card ditambah (kekalkan gandaan 4) |
-| Redesign v2 belum merge | Branch `redesign/drafting-sheet-v2` commit lokal; belum push/PR. Site live masih versi lama |
-| Nama syarikat lama dalam git history | Commit lama kekal terdedah; tulis semula history tak disyorkan |
+| Search Console | Tindakan user: submit semula `sitemap.xml` dan Request indexing untuk `financial-tracker.html` |
+| Grid Selected work | Kekalkan bilangan card gandaan 4 bila tambah projek (4/2/1 lajur genap) |
+| URL repo `hafizz-training-log` | Link "View source" di card Training Log masih ada nama. Perlu user rename repo di GitHub, kemudian kemas kini link |
+| Nama dalam PDF sijil | Surname redacted; nama pertama mungkin ada. Perlu versi sijil baru jika mahu dibuang |
+| Nama syarikat & nama peribadi dalam git history | Commit lama kekal terdedah; tulis semula history tak disyorkan |
 | `metrain.brodynhq.com` masih hidup bila PC on | Tindakan user: letak Cloudflare Access (Allow → emel sendiri, One-time PIN) atau matikan tunnel; uji dalam incognito |
-| Search Console | `financial-tracker.html` sudah dalam `sitemap.xml`. Tindakan user: selepas merge, submit semula sitemap / Request indexing di Search Console |
+| Font Geist | Rujukan guna Geist; kita guna system stack. Perlu host fail font sendiri jika mahu (lesen OFL), tunggu keputusan user |
 
 ## Log Round (terbaru atas)
+
+## 2026-12-15 — Tamat sesi
+
+PR #24 (redesign), #25 (case study Financial Tracker + video + sitemap), #26 (buang nama peribadi) merged; `main` bersih dan sync. Tinggal tindakan user di Search Console dan keputusan rename repo/font (lihat Isu terbuka).
 
 ## 2026-12-15 — Buang nama peribadi dari website (branch `chore/remove-personal-name`, PR #26)
 
@@ -43,7 +52,7 @@ Baca projek sumber (PROGRESS/CLAUDE, folder `video/`, README template awam). Vid
 - Homepage: card Financial Tracker guna poster + butang utama "Watch the demo" (link GitHub template jadi pautan kedua); mini-card hero & footer ikut sama.
 - `sitemap.xml`: `financial-tracker.html` ditambah atas permintaan user (index Google). Isu #4 (case study Financial Tracker) selesai.
 
-## 2026-12-15 — Redesign "drafting sheet v2" (branch `redesign/drafting-sheet-v2`, belum PR)
+## 2026-12-15 — Redesign "drafting sheet v2" (branch `redesign/drafting-sheet-v2`, PR #24 merged)
 
 User bagi rujukan visual luar (case study SaaS: hero gelap bertitik, tajuk dua-tona, label mono bertanda ■, margin berhatch + garis panduan putus-putus, carta Gantt, pokok IA, meter tick, bracket sudut). Diterjemah ke BRODYN tanpa salin angka/klien rekaan.
 
