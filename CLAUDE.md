@@ -4,7 +4,7 @@ Baca [PROGRESS.md](PROGRESS.md) dulu sebelum mula kerja, dan update dia lepas ke
 
 ## Apa projek ni
 
-Website personal/business untuk BRODYN (Hafizz) — Business Intelligence & Digital Solutions.
+Website personal/business untuk BRODYN — Business Intelligence & Digital Solutions.
 Static HTML/CSS, takde build step, takde JS framework, takde dependency luar.
 Host kat GitHub Pages, repo `brodyn-dev/brodyn-dev.github.io`, custom domain `brodynhq.com` (fail `CNAME`).
 GitHub Pages serve terus dari branch `main` (takde GitHub Actions workflow) — commit/merge ke `main` = live terus.

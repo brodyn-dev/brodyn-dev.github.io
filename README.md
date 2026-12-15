@@ -2,7 +2,7 @@
 
 Business Intelligence & Digital Solutions — **[brodynhq.com](https://brodynhq.com)**
 
-Personal and business website for BRODYN, by Hafizz. It covers services (BI and analytics, automation, business systems, websites, research and reporting), selected projects, skills, credentials and contact details.
+Personal and business website for BRODYN. It covers services (BI and analytics, automation, business systems, websites, research and reporting), selected projects, skills, credentials and contact details.
 
 ## Tech
 
