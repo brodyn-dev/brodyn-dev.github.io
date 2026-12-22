@@ -6,7 +6,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <title>Malaysia Labour Market Dashboard | Brodyn</title>
-<meta name="description" content="A Power BI portfolio project exploring Malaysian employment trends and unemployment using OpenDOSM data. July and June 2026 dashboard snapshots.">
+<meta name="description" content="An independent bilingual web app on Malaysian jobs, pay and prices, built from OpenDOSM open data. It started as a Power BI dashboard.">
 <meta name="theme-color" content="#0d111a">
 <link rel="canonical" href="https://brodynhq.com/malaysia-labour-market.html">
 <link rel="stylesheet" href="assets/site.css">
@@ -23,48 +23,62 @@
 <main id="main">
 
 <section class="case-hero dark"><div class="in">
-<p class="label">Portfolio / Public data / Power BI</p>
+<p class="label">Portfolio / Public data / Web app</p>
 <h1>Malaysia Labour<br><span class="dim">Market Intelligence</span></h1>
-<p class="lead">Understanding employment trends and looking beyond the headline unemployment rate.</p>
-<div class="actions"><a class="btn light" href="https://app.powerbi.com/view?r=eyJrIjoiMTdkZWMxNzEtMDdmMC00MTY0LWEzZDEtYjRiYjQwNDViMjVlIiwidCI6ImM4NjhmMmQ4LTllNmYtNDYxYy05MTQwLWY2NTFiYmU3MTFkNiJ9" target="_blank" rel="noopener noreferrer">Open interactive Power BI report<span class="visually-hidden"> (opens in a new tab)</span></a><a class="btn ghost" href="index.html#work">Back to projects</a></div>
+<p class="lead">Jobs, pay and prices in official numbers, and where you stand among them.</p>
+<div class="actions"><a class="btn light" href="https://labourmarket.brodynhq.com" target="_blank" rel="noopener noreferrer">Open live site<span class="visually-hidden"> (opens in a new tab)</span></a><a class="btn ghost" href="index.html#work">Back to projects</a></div>
 </div></section>
 
 <section class="section"><div class="in case">
-<div><p class="label">The question</p><h2>How is the labour market changing?</h2></div>
+<div><p class="label">The question</p><h2>What do the official numbers mean for one person?</h2></div>
 <div class="case-copy">
-<p>How are employment and labour force participation changing in Malaysia, and what does the composition of unemployment reveal beyond the headline rate?</p>
-<h3>The approach</h3>
-<p>This project uses DOSM data from OpenDOSM to organise key indicators into two Power BI views: a labour market overview and an unemployment deep dive. Period selectors, year-on-year comparisons and historical trends support regular review.</p>
-<p><strong>Role:</strong> Data preparation, dashboard development and reporting. <strong>Tools:</strong> Power BI and Power Query. <strong>Source:</strong> Department of Statistics Malaysia, OpenDOSM. This is an independent portfolio project.</p>
+<p>Official labour statistics are spread across many tables. This project brings the labour force survey together with wages, consumer prices, household income, GDP and population data, all from <a href="https://open.dosm.gov.my" target="_blank" rel="noopener noreferrer">OpenDOSM</a>, the open data of the Department of Statistics Malaysia (DOSM).</p>
+<p><strong>Role:</strong> Data preparation, analysis and site build, working with Claude Code. <strong>Tools:</strong> Python, JavaScript, hand-written SVG charts and GitHub Actions. This is an independent project, not an official DOSM product.</p>
 </div>
 </div></section>
 
 <section class="section"><div class="in case">
-<div><p class="label">01 / July 2026 snapshot</p><h2>Labour market overview</h2></div>
+<div><p class="label">01 / The report</p><h2>One site, many questions</h2></div>
 <div class="case-copy">
-<p>Employment, labour force, unemployment and participation trends in one view.</p>
-<figure class="shot"><a href="labour-overview.png" target="_blank" rel="noopener"><img src="labour-overview.png" width="1280" height="720" alt="July 2026 dashboard showing labour force of 17.37 million, employed persons of 16.85 million and unemployment rate of 3.0 percent"></a><figcaption>July 2026 selected in the supplied dashboard. Select the image to open at full size.</figcaption></figure>
-<div class="findings"><article><strong>17.37m</strong><p>Labour force in the July overview; dashboard values are rounded.</p></article><article><strong>+176.1k</strong><p>Year-on-year increase in employment shown in the July report.</p></article><article><strong>3.0%</strong><p>July unemployment rate, with an unchanged year-on-year rate shown.</p></article></div>
+<figure class="shot"><a href="assets/media/labour-market-overview.png" target="_blank" rel="noopener"><img src="assets/media/labour-market-overview.png" width="1280" height="720" alt="Overview page with unemployment rate, employment, median pay and consumer price figures"></a><figcaption>Overview page, captured December 2026. Figures on the live site change as DOSM publishes new data.</figcaption></figure>
+<p>Pages cover jobs, pay, prices, household income and poverty, states, districts, 222 parliamentary and 600 state seats, sector productivity, the wider economy and exports. The site is available in English and Bahasa Melayu, in light and dark themes.</p>
 </div>
 </div></section>
 
 <section class="section"><div class="in case">
-<div><p class="label">02 / June 2026 snapshot</p><h2>Unemployment deep dive</h2></div>
+<div><p class="label">02 / Personal comparison</p><h2>Where do I stand?</h2></div>
 <div class="case-copy">
-<p>Compare active and inactive unemployment, unemployment duration and the long-term share of active unemployment.</p>
-<figure class="shot"><a href="unemployment-deep-dive.png" target="_blank" rel="noopener"><img src="unemployment-deep-dive.png" width="1280" height="720" loading="lazy" alt="June 2026 unemployment dashboard showing 517.8 thousand unemployed persons, including 410.9 thousand active and 106.9 thousand inactive unemployed"></a><figcaption>June 2026 selected in this view. Its reporting period differs from the overview above.</figcaption></figure>
-<p>The June report shows 410.9k active and 106.9k inactive unemployed persons. The long-term share of active unemployment is 5.3%, up 0.3 percentage points year on year.</p>
-<p class="note">Snapshot note: the supplied image displays 63.6% in its takeaway and 63.7% in the duration chart for unemployment below three months. That figure is excluded from the written findings pending reconciliation.</p>
+<figure class="shot"><a href="assets/media/labour-market-compare.png" target="_blank" rel="noopener"><img src="assets/media/labour-market-compare.png" width="1280" height="720" loading="lazy" alt="Where do I stand page with choices for pay, household, job search, study and self-employment"></a><figcaption>The comparison form before anything is typed.</figcaption></figure>
+<p>Compare your pay, household income, job search, qualification or type of self-employment with DOSM figures, then share the result as a picture that leaves out the amounts you typed. It runs in the browser only: nothing typed is sent, saved or put in the address. It is a comparison with groups, not advice.</p>
 </div>
 </div></section>
 
 <section class="section"><div class="in case">
-<div><p class="label">Use and limits</p><h2>How the report can be used</h2></div>
+<div><p class="label">03 / Reliability</p><h2>Checked, not just charted</h2></div>
 <div class="case-copy">
-<p>Use the overview to review headline movements, then explore the unemployment breakdown to identify where further investigation may be useful. The report describes patterns; it does not establish their causes or measure the impact of a policy.</p>
-<h3>Reading the data carefully</h3>
-<p>The dashboard notes a population reference change: data before 2025 uses the 2010 Census reference, while data from 2025 uses the 2020 Census reference. A trend break may therefore occur from 2025 onwards. The images are fixed snapshots; selections and data in the interactive report may differ.</p>
-<div class="actions"><a class="btn" href="https://app.powerbi.com/view?r=eyJrIjoiMTdkZWMxNzEtMDdmMC00MTY0LWEzZDEtYjRiYjQwNDViMjVlIiwidCI6ImM4NjhmMmQ4LTllNmYtNDYxYy05MTQwLWY2NTFiYmU3MTFkNiJ9" target="_blank" rel="noopener noreferrer">Explore the interactive report<span class="visually-hidden"> (opens in a new tab)</span></a><a class="btn line" href="mailto:admin@brodynhq.com">Discuss a reporting project</a></div>
+<p>The build runs automated checks on the data. Inconsistencies inside the source data are listed as warnings on a public data quality page and are not silently corrected. Numbers in the report text are computed from the data, and an audit runs on every code change. Each chart has a data table.</p>
+<p>For researchers, chart cards offer downloads, APA and BibTeX citations and direct links.</p>
+<div class="actions"><a class="btn line" href="https://labourmarket.brodynhq.com/quality" target="_blank" rel="noopener noreferrer">Data quality page<span class="visually-hidden"> (opens in a new tab)</span></a><a class="btn line" href="https://github.com/brodyn-dev/malaysia-labour-market-intelligence" target="_blank" rel="noopener noreferrer">Source on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></div>
+</div>
+</div></section>
+
+<section class="section"><div class="in case">
+<div><p class="label">Version 1</p><h2>It started in Power BI</h2></div>
+<div class="case-copy">
+<p>The first version was a two-page Power BI report: a labour market overview and an unemployment deep dive. It was rebuilt as a web app to cover more data and to work better for visitors. The images below are fixed 2026 snapshots.</p>
+<figure class="shot"><a href="labour-overview.png" target="_blank" rel="noopener"><img src="labour-overview.png" width="1280" height="720" loading="lazy" alt="Power BI version, July 2026 labour market overview"></a><figcaption>Version 1, July 2026 selected.</figcaption></figure>
+<figure class="shot"><a href="unemployment-deep-dive.png" target="_blank" rel="noopener"><img src="unemployment-deep-dive.png" width="1280" height="720" loading="lazy" alt="Power BI version, June 2026 unemployment deep dive"></a><figcaption>Version 1, June 2026 selected. The takeaway shows 63.6% and the duration chart 63.7% for unemployment below three months; this was not reconciled.</figcaption></figure>
+<div class="actions"><a class="btn line" href="https://app.powerbi.com/view?r=eyJrIjoiMTdkZWMxNzEtMDdmMC00MTY0LWEzZDEtYjRiYjQwNDViMjVlIiwidCI6ImM4NjhmMmQ4LTllNmYtNDYxYy05MTQwLWY2NTFiYmU3MTFkNiJ9" target="_blank" rel="noopener noreferrer">Open the Power BI report<span class="visually-hidden"> (opens in a new tab)</span></a></div>
+</div>
+</div></section>
+
+<section class="section"><div class="in case">
+<div><p class="label">Use and limits</p><h2>Reading it carefully</h2></div>
+<div class="case-copy">
+<p>The report describes patterns; it does not establish their causes or measure the impact of a policy. Population reference changes can break trends around 2025.</p>
+<p><strong>Not yet tested:</strong> screen readers, real phones and printing. Automated checks have run; an independent audit has not.</p>
+<p>Source: Department of Statistics Malaysia through OpenDOSM, CC BY 4.0, modified in this project.</p>
+<div class="actions"><a class="btn" href="https://labourmarket.brodynhq.com" target="_blank" rel="noopener noreferrer">Explore the live site<span class="visually-hidden"> (opens in a new tab)</span></a><a class="btn line" href="mailto:admin@brodynhq.com">Discuss a reporting project</a></div>
 </div>
 </div></section>
 

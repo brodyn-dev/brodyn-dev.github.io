@@ -29,12 +29,12 @@
 <div class="actions"><a class="btn light" href="#services">Explore services <span aria-hidden="true">&crarr;</span></a><a class="btn ghost" href="#work">View the work</a></div>
 
 <aside class="window" aria-labelledby="win-title">
-<div class="win-bar"><span>Selected work &middot; 3 of 8</span><a href="#work">All projects</a></div>
+<div class="win-bar"><span>Selected work &middot; 3 of 7</span><a href="#work">All projects</a></div>
 <h2 class="win-title" id="win-title">Built, shipped, explained.</h2>
 <p class="win-sub">Three projects from the portfolio, from data to working software.</p>
 <ul class="win-grid">
+<li><a class="mini" href="malaysia-labour-market.html"><span class="mini-tag">Public data &middot; Live web app &middot; Case study</span><strong>Malaysia Labour Market Intelligence</strong><span class="mini-desc">Jobs, pay and prices from official open data, in English and Bahasa Melayu.</span><span class="mini-go">Read case study</span></a></li>
 <li><a class="mini" href="financial-tracker.html"><span class="mini-tag">Python &middot; Finance &middot; Demo video</span><strong>Local-First Financial Tracker</strong><span class="mini-desc">Statements in, categorised dashboard out. Runs on my own PC, with LHDN-first tax categories.</span><span class="mini-go">Watch the demo</span></a></li>
-<li><a class="mini" href="malaysia-labour-market.html"><span class="mini-tag">Power BI &middot; Public data &middot; Case study</span><strong>Malaysia Labour Market Intelligence</strong><span class="mini-desc">Employment trends and an unemployment deep dive in an interactive report.</span><span class="mini-go">Read case study</span></a></li>
 <li><a class="mini" href="https://mebooksv2.vercel.app" target="_blank" rel="noopener noreferrer"><span class="mini-tag">React &middot; Supabase &middot; Live web app</span><strong>MeBooks Reading Tracker</strong><span class="mini-desc">Log books, reading sessions and streaks, with private shelves.</span><span class="mini-go">Open app<span class="visually-hidden"> (opens in a new tab)</span></span></a></li>
 </ul>
 </aside>
@@ -58,16 +58,28 @@
 
 <section class="section" id="work"><div class="in">
 <div class="head split">
-<div><p class="label">Selected work</p><h2>Eight projects. <span class="dim">Each one states its scope and current stage.</span></h2></div>
-<div class="board" aria-label="Status of the eight projects"><p class="label">Status of the 8 projects</p>
+<div><p class="label">Selected work</p><h2>Seven projects. <span class="dim">Each one states its scope and current stage.</span></h2></div>
+<div class="board" aria-label="Status of the seven projects"><p class="label">Status of the 7 projects</p>
 <ul>
 <li><span class="b-num">4</span><span class="b-name">Live, in use or published</span><span class="ticks" aria-hidden="true" style="--f:20"></span></li>
-<li><span class="b-num">3</span><span class="b-name">In development</span><span class="ticks" aria-hidden="true" style="--f:15"></span></li>
+<li><span class="b-num">2</span><span class="b-name">In development</span><span class="ticks" aria-hidden="true" style="--f:10"></span></li>
 <li><span class="b-num">1</span><span class="b-name">Practice, summary only</span><span class="ticks" aria-hidden="true" style="--f:5"></span></li>
 </ul></div>
 </div>
 
 <div class="cards">
+
+<article class="card feature">
+<div class="plate"><a href="malaysia-labour-market.html"><img src="assets/media/labour-market-overview.png" width="1280" height="720" alt="Overview page of the Malaysia Labour Market web app with headline figures and charts" loading="lazy"></a><span class="badge on">Live</span></div>
+<div class="card-body">
+<h3>Malaysia Labour Market Intelligence</h3>
+<ul class="tech"><li>OpenDOSM</li><li>Python</li><li>JavaScript &amp; SVG</li><li>GitHub Actions</li><li>Claude Code</li></ul>
+<p>A bilingual web app that links jobs, pay, prices and household income from official open data. Visitors can compare their own situation with national figures without their entries leaving the browser.</p>
+<div class="card-foot">
+<p class="status">Live, independent public-data project (started as a Power BI dashboard)</p>
+<div class="actions"><a class="btn" href="https://labourmarket.brodynhq.com" target="_blank" rel="noopener noreferrer">Open live site<span class="visually-hidden"> (opens in a new tab)</span></a><a class="link" href="malaysia-labour-market.html">Read case study</a><a class="link" href="https://github.com/brodyn-dev/malaysia-labour-market-intelligence" target="_blank" rel="noopener noreferrer">View source on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></div>
+</div>
+</div></article>
 
 <article class="card">
 <div class="plate"><a href="financial-tracker.html"><img class="poster" src="assets/media/financial-tracker-poster.jpg" width="720" height="1280" alt="Demo dashboard of the Financial Tracker showing a net worth chart, fake data" loading="lazy"></a><span class="badge on">In use</span></div>
@@ -121,18 +133,6 @@
 </div></article>
 
 <article class="card">
-<div class="plate"><span class="badge">In development</span></div>
-<div class="card-body">
-<h3>Malaysia Labour Market Vulnerability Research</h3>
-<ul class="tech"><li>OpenDOSM</li><li>Python</li><li>Git &amp; GitHub</li></ul>
-<p>An ongoing research portfolio project developing a reproducible workflow for Malaysian labour market data.</p>
-<div class="card-foot">
-<details><summary>Read project overview</summary><p><strong>Current work.</strong> Downloading and processing monthly labour force data with Python, checking data consistency and preparing year-on-year indicators.</p><p><strong>Approach.</strong> Separate raw and processed data, maintain scripts with Git, and document work in GitHub.</p><p><strong>Next steps.</strong> Extend the analysis and research scope. Findings and a completed vulnerability framework are not yet published.</p></details>
-<p class="status">In development (research portfolio)</p>
-</div>
-</div></article>
-
-<article class="card">
 <div class="plate"><span class="badge">Summary only</span></div>
 <div class="card-body">
 <h3>Vending Business Analytics</h3>
@@ -153,18 +153,6 @@
 <div class="card-foot">
 <details><summary>Read project overview</summary><p><strong>Question.</strong> Which segments contribute to sales and profit, and where do margins weaken?</p><p><strong>Planned analysis.</strong> Monthly sales and profit trends, segment performance, product comparisons and discount analysis.</p><p><strong>Data.</strong> Microsoft&rsquo;s Financial Sample dataset. This is a learning and demonstration project, not a real company&rsquo;s financial results.</p><p><strong>Status.</strong> In development. The final dashboard and findings will be added when complete.</p></details>
 <p class="status">In development (preview coming soon)</p>
-</div>
-</div></article>
-
-<article class="card">
-<div class="plate"><a href="malaysia-labour-market.html"><img src="labour-overview.png" width="1280" height="720" alt="Malaysia labour market dashboard, July 2026" loading="lazy"></a><span class="badge on">Published</span></div>
-<div class="card-body">
-<h3>Malaysia Labour Market Intelligence</h3>
-<ul class="tech"><li>OpenDOSM</li><li>Power BI</li><li>Public data</li></ul>
-<p>Employment trends and an unemployment deep dive, brought together in an interactive report.</p>
-<div class="card-foot">
-<p class="status">Published dashboard (public-data portfolio)</p>
-<div class="actions"><a class="btn" href="malaysia-labour-market.html">View case study</a><a class="link" href="https://app.powerbi.com/view?r=eyJrIjoiMTdkZWMxNzEtMDdmMC00MTY0LWEzZDEtYjRiYjQwNDViMjVlIiwidCI6ImM4NjhmMmQ4LTllNmYtNDYxYy05MTQwLWY2NTFiYmU3MTFkNiJ9" target="_blank" rel="noopener noreferrer">Open Power BI report<span class="visually-hidden"> (opens in a new tab)</span></a></div>
 </div>
 </div></article>
 
@@ -225,7 +213,7 @@
 <div class="footer-grid">
 <div class="footer-brand"><a class="brand" href="#top" aria-label="Brodyn home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-text"><b>BRODYN</b></span></a><p>Business Intelligence &amp; Digital Solutions, independently operated in Malaysia.</p></div>
 <div><h3>Explore</h3><ul class="footer-links"><li><a href="#top">Home</a></li><li><a href="#services">Services</a></li><li><a href="#work">Portfolio</a></li><li><a href="#skills">Skills</a></li><li><a href="#about">About</a></li><li><a href="#credentials">Credentials</a></li><li><a href="#contact">Contact</a></li></ul></div>
-<div><h3>Selected projects</h3><ul class="footer-links"><li><a href="financial-tracker.html">Local-First Financial Tracker (demo video)</a></li><li><a href="https://github.com/brodyn-dev/financial-tracker-template" target="_blank" rel="noopener noreferrer">Financial Tracker template on GitHub</a></li><li><a href="https://demo.dreeve.app/dashboard" target="_blank" rel="noopener noreferrer">Personal Training Log Dashboard (Dreeve demo)</a></li><li><a href="https://mebooksv2.vercel.app" target="_blank" rel="noopener noreferrer">MeBooks Reading Tracker</a></li><li><a href="malaysia-labour-market.html">Malaysia Labour Market Intelligence</a></li><li><a href="https://app.powerbi.com/view?r=eyJrIjoiMTdkZWMxNzEtMDdmMC00MTY0LWEzZDEtYjRiYjQwNDViMjVlIiwidCI6ImM4NjhmMmQ4LTllNmYtNDYxYy05MTQwLWY2NTFiYmU3MTFkNiJ9" target="_blank" rel="noopener noreferrer">Open Power BI report</a></li></ul></div>
+<div><h3>Selected projects</h3><ul class="footer-links"><li><a href="financial-tracker.html">Local-First Financial Tracker (demo video)</a></li><li><a href="https://github.com/brodyn-dev/financial-tracker-template" target="_blank" rel="noopener noreferrer">Financial Tracker template on GitHub</a></li><li><a href="https://demo.dreeve.app/dashboard" target="_blank" rel="noopener noreferrer">Personal Training Log Dashboard (Dreeve demo)</a></li><li><a href="https://mebooksv2.vercel.app" target="_blank" rel="noopener noreferrer">MeBooks Reading Tracker</a></li><li><a href="malaysia-labour-market.html">Malaysia Labour Market Intelligence</a></li><li><a href="https://labourmarket.brodynhq.com" target="_blank" rel="noopener noreferrer">Labour Market live site</a></li></ul></div>
 </div>
 <div class="footer-bottom"><span>&copy; 2026 Brodyn Enterprise.</span><a href="#top">Back to top</a></div>
 </div></footer>

@@ -4,7 +4,7 @@
 
 - Branch `main`, bersih, sync dengan `origin/main`. Live di brodynhq.com. Repo **public**, `main` ada branch protection (PR diperlukan, admin boleh bypass).
 - Reka bentuk: "drafting sheet v2" (PR #24): header/hero/contact gelap, badan terang, margin berhatch, label mono, tajuk dua-tona. Halaman: `index.html`, `malaysia-labour-market.html`, `financial-tracker.html` (PR #25, video demo data rekaan di `assets/media/`).
-- Selected work: 8 card dalam grid 4-lajur (terbaru di depan: Financial Tracker, Training Log, MeBooks, ...). `LICENSE` = all rights reserved.
+- Selected work: 7 card dalam grid 4-lajur (depan: Labour Market feature 2 lajur, Financial Tracker, Training Log, ...). `LICENSE` = all rights reserved.
 - Nama peribadi tak disebut di copy website/dokumentasi (PR #26).
 - Git lokal repo ni guna emel noreply GitHub (privacy emel hidup; emel sebenar akan ditolak GH007).
 
@@ -27,7 +27,7 @@
 | Isu | Nota |
 |---|---|
 | Search Console | Tindakan user: submit semula `sitemap.xml` dan Request indexing untuk `financial-tracker.html` |
-| Grid Selected work | Kekalkan bilangan card gandaan 4 bila tambah projek (4/2/1 lajur genap) |
+| Grid Selected work | Kekalkan jumlah slot gandaan 4 bila tambah projek (card feature = 2 slot) |
 | URL repo `hafizz-training-log` | Link "View source" di card Training Log masih ada nama. Perlu user rename repo di GitHub, kemudian kemas kini link |
 | Nama dalam PDF sijil | Surname redacted; nama pertama mungkin ada. Perlu versi sijil baru jika mahu dibuang |
 | Nama syarikat & nama peribadi dalam git history | Commit lama kekal terdedah; tulis semula history tak disyorkan |
@@ -35,6 +35,13 @@
 | Font Geist | Rujukan guna Geist; kita guna system stack. Perlu host fail font sendiri jika mahu (lesen OFL), tunggu keputusan user |
 
 ## Log Round (terbaru atas)
+
+## 2026-12-22 — Highlight Labour Market web app (branch `feature/labour-market-web-highlight`)
+
+- Case study ditulis semula ikut versi web (labourmarket.brodynhq.com); Power BI jadi bahagian "Version 1". Screenshot baru di `assets/media/labour-market-*.png` (borang kosong, tiada data peribadi).
+- Homepage: card Labour Market jadi `.card.feature` (2 lajur, depan sekali), mini-card hero pertama. Card "Vulnerability Research" dibuang (user setuju), jadi 7 projek; 2 + 6 slot kekalkan grid penuh pada 4 dan 2 lajur.
+- Jangan klaim "auto-update harian" sampai larian berjadual dilihat di Actions projek Labour Market.
+- Diuji: 1366, 800 dan 375px di preview lokal. Belum: telefon sebenar.
 
 ## 2026-12-15 — Tamat sesi
 
