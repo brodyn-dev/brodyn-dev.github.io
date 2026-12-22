@@ -15,7 +15,8 @@ GitHub Pages serve terus dari branch `main` (takde GitHub Actions workflow) — 
 - `malaysia-labour-market.html`, `financial-tracker.html`, `business-financial-review.html` — case study page (kongsi stylesheet + nav dengan index)
 - `assets/media/` — video demo Financial Tracker + poster. **Data rekaan sahaja**; jangan letak video/screenshot dengan data kewangan sebenar
 - `assets/tokens.css` + `assets/base.css` — design tokens & reset
-- `assets/site.css` — shared stylesheet (sistem "drafting sheet" v2: hero & contact gelap, badan terang, margin berhatch, radius 0, keyline, label mono, tajuk dua-tona; skip link, reduced-motion). Tekstur titik = CSS gradient sebab CSP `img-src 'self'`
+- `assets/site.css` — shared stylesheet (sistem v3 "premium": DM Sans self-host, kad radius 16px + bayang lembut, ruang lapang, hero & contact gelap, satu signal teal (`--teal-ink` untuk teks atas cerah); skip link, reduced-motion, scroll reveal CSS sahaja)
+- `assets/fonts/` (DM Sans + OFL.txt, notis dalam `NOTICE.md`), `assets/covers/` — SVG abstrak untuk projek tanpa screenshot
 - `assets/theme-monochrome.css` — **tak di-link lagi** (di-unlink semasa redesign PR #11), fail dikekalkan je. Jangan link balik tanpa sebab.
 - `LICENSE` — all rights reserved (keputusan user; jangan tukar ke MIT/open tanpa diminta)
 - `CNAME`, `robots.txt`, `sitemap.xml` — jangan tukar melainkan diminta
