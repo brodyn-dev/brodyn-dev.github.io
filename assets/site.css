@@ -113,6 +113,7 @@
 
 .cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
 .card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--rule-strong); }
+.card.feature { grid-column: span 2; }
 .plate { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--night-2); border-bottom: 1px solid var(--rule-strong); }
 .plate::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(132, 150, 184, 0.55) 1px, transparent 1.6px); background-size: 8px 8px; mask-image: radial-gradient(ellipse 70% 90% at var(--hx, 100%) var(--hy, 100%), #000 0, transparent 75%); }
 .plate:has(img)::before { display: none; }
@@ -256,6 +257,7 @@ details[open] > summary::after { content: "\2212"; }
 @media (max-width: 45rem) {
   :root { --overlap: 48px; }
   .cards { grid-template-columns: minmax(0, 1fr); }
+  .card.feature { grid-column: auto; }
   .tree-cols { grid-template-columns: minmax(0, 1fr); }
   .cred li { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); }
   .findings { grid-template-columns: minmax(0, 1fr); }
