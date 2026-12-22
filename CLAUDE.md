@@ -1,38 +1,41 @@
 # BRODYN website (brodynhq.com)
 
-Baca [PROGRESS.md](PROGRESS.md) dulu sebelum mula kerja, dan update dia lepas keputusan/pembetulan penting.
+Baca bahagian atas [PROGRESS.md](PROGRESS.md) (Status semasa + Isu terbuka) dulu sebelum mula kerja, dan update dia lepas keputusan/pembetulan penting.
 
-## Apa projek ni
+## 1. Ringkasan
 
-Website personal/business untuk BRODYN — Business Intelligence & Digital Solutions.
-Static HTML/CSS, takde build step, takde JS framework, takde dependency luar.
-Host kat GitHub Pages, repo `brodyn-dev/brodyn-dev.github.io`, custom domain `brodynhq.com` (fail `CNAME`).
-GitHub Pages serve terus dari branch `main` (takde GitHub Actions workflow) — commit/merge ke `main` = live terus.
+Website BRODYN — Business Intelligence & Digital Solutions. Static HTML/CSS: tiada build step, JavaScript atau dependency luar.
+GitHub Pages, repo `brodyn-dev/brodyn-dev.github.io`, domain `brodynhq.com` (fail `CNAME`). `main` = live terus (tiada Actions workflow).
 
-## Struktur fail
+## 2. Peta fail
 
-- `index.html` — homepage (hero, services, portfolio/work, skills, about, contact)
-- `malaysia-labour-market.html`, `financial-tracker.html`, `business-financial-review.html` — case study page (kongsi stylesheet + nav dengan index)
-- `assets/media/` — video demo Financial Tracker + poster. **Data rekaan sahaja**; jangan letak video/screenshot dengan data kewangan sebenar
-- `assets/tokens.css` + `assets/base.css` — design tokens & reset
-- `assets/site.css` — shared stylesheet (sistem v3 "premium": DM Sans self-host, kad radius 16px + bayang lembut, ruang lapang, hero & contact gelap, satu signal teal (`--teal-ink` untuk teks atas cerah); skip link, reduced-motion, scroll reveal CSS sahaja)
-- `assets/fonts/` (DM Sans + OFL.txt, notis dalam `NOTICE.md`), `assets/covers/` — SVG abstrak untuk projek tanpa screenshot
-- `assets/theme-monochrome.css` — **tak di-link lagi** (di-unlink semasa redesign PR #11), fail dikekalkan je. Jangan link balik tanpa sebab.
-- `LICENSE` — all rights reserved (keputusan user; jangan tukar ke MIT/open tanpa diminta)
-- `CNAME`, `robots.txt`, `sitemap.xml` — jangan tukar melainkan diminta
-- `README.md` — muka depan repo (public): tech, struktur, cara run lokal, workflow PR. Kekalkan profesional.
-- `.claude/` — config preview lokal, di-gitignore (tak ditrack).
-- `_old-drafts/` — arkib draf/export lama (zip & folder extract versi sebelum ni), **tak ditrack git** (.gitignore). Boleh padam bila dah confirm tak perlu.
+- `index.html` — homepage (hero, workflow, work, services, skills, about, contact)
+- `malaysia-labour-market.html`, `financial-tracker.html`, `business-financial-review.html` — case study (kongsi stylesheet + nav)
+- `404.html` — path mesti mula dengan `/`
+- `assets/tokens.css`, `assets/base.css` — design tokens & reset
+- `assets/site.css` — stylesheet utama (sistem v3 "premium": DM Sans, kad bucu bulat + bayang lembut, ruang lapang, hero & contact gelap, satu aksen teal; `--teal-ink` untuk teks atas cerah)
+- `assets/fonts/` (DM Sans + OFL, notis dalam `NOTICE.md`), `assets/covers/` (SVG abstrak), `assets/icons/` + `favicon.ico` (favicon, touch icon, share-card)
+- `assets/media/` — video & screenshot demo. **Data rekaan sahaja**
+- `LICENSE` (all rights reserved), `README.md` (muka depan public, kekalkan profesional), `.claude/` (preview lokal, gitignored)
 
-## Peraturan kerja
+## 3. Arahan lazim
 
-- Ni live production website — jangan push terus ke `main` untuk perubahan besar. Guna branch + PR macam workflow sedia ada (lihat git log untuk contoh nama branch & commit message).
-- Jangan ubah `CNAME` kecuali diminta — ubah ni boleh rosakkan domain brodynhq.com.
-- Bahagian sijil/Credentials dah dibuang atas permintaan user (22 Dis 2026). Jangan tambah balik tanpa diminta.
-- Commit message boleh guna Bahasa Melayu (ikut history sedia ada) atau English — tengok konteks.
-- Perubahan visual besar (tema, layout) **mesti** branch + PR — push direct ke `main` pernah di-block classifier.
-- Lepas fix visual, check grid di beberapa lebar (mobile, 2-lajur, 3-lajur desktop) — isu slot kosong hanya nampak di desktop lebar.
+- Preview lokal: server `static-preview` dalam `.claude/launch.json` (port 8799). CSS di-cache pelayar; hard reload bila semak.
+- Screenshot Edge headless: jalankan dari PowerShell, bukan Git Bash.
+
+## 4. Aliran kerja
+
+- Perubahan visual, copy atau besar = branch + PR; merge hanya selepas user setuju. Push terus ke `main` untuk perubahan besar tak dibenarkan.
+- Commit message: English (ringkas, imperatif).
+- Lepas fix visual, semak grid dan overflow pada mobile, 2-lajur dan desktop lebar.
+
+## 5. Peraturan
+
+- Jangan ubah `CNAME`, `robots.txt`, `sitemap.xml` atau lesen tanpa diminta (tambah page baru ke sitemap: tanya dulu).
+- Jangan link balik `assets/theme-monochrome.css` (fail lama, tak digunakan).
+- Section Credentials dah dibuang atas permintaan user. Jangan tambah balik.
+- Jangan invent fakta/testimoni/logo klien. Card projek mesti jujur (fork = "customized open-source").
+- Contrast min 4.5:1 (WCAG AA), diukur.
 - Jangan sebut nama laman rujukan visual dalam commit, PR atau dokumentasi.
-- Jangan invent fakta/testimoni/logo klien. Card projek mesti jujur (contoh: fork = declare "customized open-source").
-- Contrast min 4.5:1 (WCAG AA); ukur betul, bukan agak.
-- Projek perniagaan persendirian/keluarga: jangan sebut nama syarikat, kaitan keluarga atau jenis produk khusus dalam copy atau dokumentasi. Guna perihalan generik.
+- Projek perniagaan persendirian: jangan sebut nama syarikat, kaitan keluarga atau jenis produk; guna perihalan generik. Nama peribadi tak disebut dalam copy.
+- Tukar tagline = jana semula `assets/icons/share-card.png`.

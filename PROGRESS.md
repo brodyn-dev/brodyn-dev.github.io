@@ -1,6 +1,47 @@
 # Progress Log
 
-## 2026-12-22 — Favicon, gambar preview link, page 404 (branch feature/favicon-preview-404)
+## Status semasa (2026-12-22)
+
+- Branch `main`, live di brodynhq.com. Repo **public**, `main` ada branch protection (PR diperlukan, admin boleh bypass).
+- Reka bentuk v3 "premium" (PR #32): DM Sans self-host, kad bucu bulat, hero dengan thumbnail 3 projek, workflow 5 langkah, services 6 kad.
+- Favicon, gambar preview link dan `404.html` (PR #33).
+- Halaman: `index.html`, 3 case study (Labour Market, Financial Tracker, Business Financial Review). Selected work: 7 card (Business Financial Review feature 2 lajur). Section Credentials dah dibuang (PR #31).
+- Git lokal repo ni guna emel noreply GitHub (emel sebenar akan ditolak GH007).
+
+## Keputusan tetap
+
+- About: tak justify; perenggan dipisah dengan jarak (`gap`).
+- Card fork open-source mesti declare "customized open-source".
+- Visual besar dan perubahan copy = branch + PR. Nama laman rujukan visual tak didedahkan.
+- Repo kekal public (Pages free perlukan public). Lesen: all rights reserved.
+- Projek perniagaan persendirian: perihalan generik sahaja.
+- Media projek: data rekaan sahaja, tiada angka/nama/bank sebenar. Instance peribadi tak dilink awam; demo pihak lain mesti di-declare.
+- Tiada JavaScript (CSP `script-src 'none'`). Font di-host sendiri (CSP `font-src 'self'`), lesen direkod dalam `NOTICE.md`.
+- Contrast min 4.5:1, diukur. Tiada metrik/testimoni/logo klien rekaan.
+- Nama peribadi tak disebut dalam copy website.
+
+## Isu terbuka
+
+| Isu | Nota |
+|---|---|
+| Uji peranti sebenar | Tindakan user: telefon sebenar (menu, hero, video + audio), Safari/Firefox |
+| Preview link | Tindakan user: hantar link di WhatsApp/LinkedIn (cache: cuba `?v=2`) |
+| Contrast 2 case page | Labour Market dan Financial Tracker belum diukur semula selepas redesign |
+| Cover abstrak | 4 card guna ilustrasi (`assets/covers/`), ganti bila ada screenshot selamat |
+| Search Console | Tindakan user: submit semula `sitemap.xml`, Request indexing untuk case study |
+| Grid Selected work | Kekalkan jumlah slot gandaan 4 bila tambah projek (card feature = 2 slot) |
+| Nombor SSM di footer | User semak sama ada patut dipaparkan |
+| URL repo `hafizz-training-log` | Link "View source" masih ada nama. User rename repo, kemudian kemas link |
+| Butiran lama dalam git history | Commit lama kekal terdedah; tulis semula history tak disyorkan |
+| `metrain.brodynhq.com` hidup bila PC on | Tindakan user: Cloudflare Access (emel sendiri, One-time PIN) atau matikan tunnel |
+
+## Log Round (terbaru atas)
+
+## 2026-12-22 — Tamat sesi
+
+PR #27–#33 merged (highlight projek, case study, buang Credentials, redesign, favicon/404). Tiada kerja kod belum-commit; baki tindakan ada dalam Isu terbuka.
+
+## 2026-12-22 — Favicon, gambar preview link, page 404 (PR #33, merged & live)
 
 - `assets/icons/` (favicon.svg, apple-touch-icon.png, share-card.png 1200x630) + `favicon.ico`; meta og/twitter di 4 page; `404.html` guna path mula dengan "/" (GitHub Pages hidang di semua kedalaman URL).
 - Kalau tukar tagline, share-card.png kena dijana semula. Preview WhatsApp/LinkedIn di-cache oleh platform tu, mungkin lambat berubah.
@@ -11,41 +52,6 @@
 - Ubah: DM Sans self-host (OFL, NOTICE.md), kad radius 16px + bayang lembut, hero dengan 3 thumbnail projek, workflow jadi 5 langkah mendatar, services jadi 6 kad, cover SVG abstrak (assets/covers), tajuk panjang dipecah jadi tajuk + subtajuk, header mobile dipendekkan, scroll reveal CSS sahaja.
 - Disemak: overflow 0 di 375px, contrast teks >= 4.5:1 (homepage + business review). Belum diuji: telefon sebenar, Safari/Firefox.
 - Item "Font Geist" tak relevan lagi (DM Sans dipakai).
-
-## Status semasa (2026-12-15)
-
-- Branch `main`, bersih, sync dengan `origin/main`. Live di brodynhq.com. Repo **public**, `main` ada branch protection (PR diperlukan, admin boleh bypass).
-- Reka bentuk: "drafting sheet v2" (PR #24): header/hero/contact gelap, badan terang, margin berhatch, label mono, tajuk dua-tona. Halaman: `index.html`, `malaysia-labour-market.html`, `financial-tracker.html` (PR #25, video demo data rekaan di `assets/media/`).
-- Selected work: 7 card dalam grid 4-lajur (depan: Labour Market feature 2 lajur, Financial Tracker, Training Log, ...). `LICENSE` = all rights reserved.
-- Nama peribadi tak disebut di copy website/dokumentasi (PR #26).
-- Git lokal repo ni guna emel noreply GitHub (privacy emel hidup; emel sebenar akan ditolak GH007).
-
-## Keputusan tetap
-
-- About: tak justify; perenggan dipisah dengan jarak (`gap`).
-- `theme-monochrome.css` tak di-link; fail dikekalkan.
-- Card fork open-source mesti declare "customized open-source".
-- Visual besar dan perubahan copy = branch + PR. Nama laman rujukan visual tak didedahkan.
-- Repo kekal public (Pages free perlukan public). Lesen: all rights reserved.
-- Projek perniagaan persendirian/keluarga: perihalan generik sahaja (tiada nama syarikat/keluarga/produk khusus).
-- Financial Tracker: hanya data rekaan (video, poster, template public). Tiada screenshot/angka/nama bank sebenar dari ledger peribadi.
-- Instance peribadi (data sebenar) tak dilink awam; bila link ke demo pihak lain, copy mesti declare itu demo rasmi.
-- Tiada JavaScript (CSP `script-src 'none'`); kad/hero mesti HTML/CSS tulen. Tekstur titik = CSS gradient; font = system stack (CSP `font-src 'self'`).
-- Contrast min 4.5:1, diukur. Tiada metrik/testimoni/logo klien rekaan.
-- Nama peribadi tak disebut dalam copy website.
-
-## Isu terbuka
-
-| Isu | Nota |
-|---|---|
-| Search Console | Tindakan user: submit semula `sitemap.xml` dan Request indexing untuk `financial-tracker.html` |
-| Grid Selected work | Kekalkan jumlah slot gandaan 4 bila tambah projek (card feature = 2 slot) |
-| URL repo `hafizz-training-log` | Link "View source" di card Training Log masih ada nama. Perlu user rename repo di GitHub, kemudian kemas kini link |
-| Nama syarikat & nama peribadi dalam git history | Commit lama kekal terdedah; tulis semula history tak disyorkan |
-| `metrain.brodynhq.com` masih hidup bila PC on | Tindakan user: letak Cloudflare Access (Allow → emel sendiri, One-time PIN) atau matikan tunnel; uji dalam incognito |
-| Font Geist | Rujukan guna Geist; kita guna system stack. Perlu host fail font sendiri jika mahu (lesen OFL), tunggu keputusan user |
-
-## Log Round (terbaru atas)
 
 ## 2026-12-22 — Buang section Credentials (branch `chore/remove-credentials`)
 
@@ -108,9 +114,9 @@ Dashboard sendiri jalan di PC user (Docker + Cloudflare Tunnel), jadi mati bila 
 
 PR #18-#22 merged; rutin tamat sesi: status/keputusan/isu terbuka dikemas kini, branch remote lapuk di-prune. Tiada kerja belum-commit.
 
-## 2026-12-03 — Buang nama syarikat & sebutan family business dari card Vending (PR #22)
+## 2026-12-03 — Buang butiran pengenalan dari card projek perniagaan persendirian (PR #22)
 
-User: tajuk card guna nama syarikat sebenar dan tak patut terdedah; kaitan family business pun tak perlu disebut. Card ditukar kepada "Vending Business Analytics", "detergent" dibuang (kurangkan risiko kenal pasti), status jadi "Practice project (summary only)". Peraturan tetap: jangan sebut nama syarikat/keluarga/jenis produk khusus bagi projek perniagaan persendirian. Nota: nama lama masih ada dalam git history awam (commit lama) — tak ditulis semula (merosakkan history).
+User: card tersebut dedahkan butiran yang patut kekal private. Tajuk dan perihalan ditukar kepada yang generik. Peraturan tetap: lihat CLAUDE.md. Nota: teks lama masih ada dalam git history awam, tak ditulis semula.
 
 ## 2026-12-03 — Hero kanan: kad data Labour Market → 3 mini-card projek (PR #21)
 
