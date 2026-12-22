@@ -36,6 +36,11 @@
 
 ## Log Round (terbaru atas)
 
+## 2026-12-22 — Refresh Financial Tracker (branch `feature/financial-tracker-refresh`)
+
+- Video demo dibina semula (37s, ada scene Patterns) daripada template awam `4538b2c` dengan data rekaan, dalam salinan sementara; poster baru. Teks page dikemas (Patterns, Map, anggaran cukai, tema).
+- Skrip video dalam repo template tak diubah: video + GIF di repo template masih versi 15 Dis. Kalau nak bina semula: tambah `generate_patterns` dalam `make_demo_ledger.py`, shot `patterns`, `DUR`/`TOTAL` = 37.4. Di Windows, jalankan `capture_shots.py` dari PowerShell (dari Git Bash, Edge headless hasilkan shot rosak).
+
 ## 2026-12-22 — Highlight Labour Market web app (branch `feature/labour-market-web-highlight`)
 
 - Case study ditulis semula ikut versi web (labourmarket.brodynhq.com); Power BI jadi bahagian "Version 1". Screenshot baru di `assets/media/labour-market-*.png` (borang kosong, tiada data peribadi).
