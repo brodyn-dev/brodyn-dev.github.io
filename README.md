@@ -2,7 +2,7 @@
 
 Business Intelligence & Digital Solutions — **[brodynhq.com](https://brodynhq.com)**
 
-Personal and business website for BRODYN. It covers services (BI and analytics, automation, business systems, websites, research and reporting), selected projects, skills, credentials and contact details.
+Personal and business website for BRODYN. It covers services (BI and analytics, automation, business systems, websites, research and reporting), selected projects, skills and contact details.
 
 ## Tech
 
@@ -16,12 +16,11 @@ Personal and business website for BRODYN. It covers services (BI and analytics, 
 
 | Path | Purpose |
 |---|---|
-| `index.html` | Homepage: hero, services, selected work, skills, about, credentials, contact |
+| `index.html` | Homepage: hero, services, selected work, skills, about, contact |
 | `malaysia-labour-market.html` | Case study: Malaysia Labour Market Intelligence (web app, started in Power BI) |
 | `business-financial-review.html` | Case study: private business financial review (demo data) |
 | `assets/tokens.css`, `assets/base.css` | Design tokens and base reset |
 | `assets/site.css` | Shared site stylesheet |
-| `assets/credentials/` | Privacy-edited course completion certificates (PDF) |
 | `CNAME`, `robots.txt`, `sitemap.xml` | Domain and search configuration |
 
 ## Run locally
@@ -46,8 +45,6 @@ Never change `CNAME` unless the domain itself is changing.
 
 ## Notes
 
-- Certificates in `assets/credentials/` are privacy-edited copies (surname redacted, metadata removed). The originals are not published.
-- Course completions are listed as learning achievements. They do not claim Microsoft, PMI or other certification.
 - Project dashboards use public or sample data only.
 
 ## Project log

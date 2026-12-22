@@ -11,13 +11,12 @@ GitHub Pages serve terus dari branch `main` (takde GitHub Actions workflow) — 
 
 ## Struktur fail
 
-- `index.html` — homepage (hero, services, portfolio/work, skills, about, credentials, contact)
+- `index.html` — homepage (hero, services, portfolio/work, skills, about, contact)
 - `malaysia-labour-market.html`, `financial-tracker.html`, `business-financial-review.html` — case study page (kongsi stylesheet + nav dengan index)
 - `assets/media/` — video demo Financial Tracker + poster. **Data rekaan sahaja**; jangan letak video/screenshot dengan data kewangan sebenar
 - `assets/tokens.css` + `assets/base.css` — design tokens & reset
 - `assets/site.css` — shared stylesheet (sistem "drafting sheet" v2: hero & contact gelap, badan terang, margin berhatch, radius 0, keyline, label mono, tajuk dua-tona; skip link, reduced-motion). Tekstur titik = CSS gradient sebab CSP `img-src 'self'`
 - `assets/theme-monochrome.css` — **tak di-link lagi** (di-unlink semasa redesign PR #11), fail dikekalkan je. Jangan link balik tanpa sebab.
-- `assets/credentials/*.pdf` — sijil yang privacy-edited (surname redacted) — jangan upload sijil asli/belum redacted
 - `LICENSE` — all rights reserved (keputusan user; jangan tukar ke MIT/open tanpa diminta)
 - `CNAME`, `robots.txt`, `sitemap.xml` — jangan tukar melainkan diminta
 - `README.md` — muka depan repo (public): tech, struktur, cara run lokal, workflow PR. Kekalkan profesional.
@@ -28,7 +27,7 @@ GitHub Pages serve terus dari branch `main` (takde GitHub Actions workflow) — 
 
 - Ni live production website — jangan push terus ke `main` untuk perubahan besar. Guna branch + PR macam workflow sedia ada (lihat git log untuk contoh nama branch & commit message).
 - Jangan ubah `CNAME` kecuali diminta — ubah ni boleh rosakkan domain brodynhq.com.
-- Sijil dalam `assets/credentials/` mesti kekal privacy-edited (surname redacted, metadata dibuang). Jangan replace dengan versi asal.
+- Bahagian sijil/Credentials dah dibuang atas permintaan user (22 Dis 2026). Jangan tambah balik tanpa diminta.
 - Commit message boleh guna Bahasa Melayu (ikut history sedia ada) atau English — tengok konteks.
 - Perubahan visual besar (tema, layout) **mesti** branch + PR — push direct ke `main` pernah di-block classifier.
 - Lepas fix visual, check grid di beberapa lebar (mobile, 2-lajur, 3-lajur desktop) — isu slot kosong hanya nampak di desktop lebar.
