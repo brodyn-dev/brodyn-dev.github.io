@@ -1,12 +1,13 @@
+@font-face { font-family: "DM Sans"; src: url("fonts/dm-sans-latin-wght.woff2") format("woff2"); font-weight: 100 1000; font-display: swap; }
 *, *::before, *::after { box-sizing: border-box; }
 html, body { overflow-x: clip; }
-html { scroll-padding-top: 88px; background: var(--paper-2); background-image: var(--hatch); }
-body { margin: 0; background: var(--paper-2); color: var(--body); font-family: var(--font-sans); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+html { scroll-padding-top: 88px; background: var(--night); }
+body { margin: 0; background: var(--paper); color: var(--body); font-family: var(--font-sans); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; }
 ::selection { background: var(--paper-3); color: var(--ink); }
 :focus-visible { outline: 2px solid var(--focus-light); outline-offset: 3px; }
 .dark :focus-visible { outline-color: var(--focus-dark); }
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
-h1, h2, h3, h4 { margin: 0; font-family: var(--font-sans); font-weight: 500; color: var(--ink); letter-spacing: -0.03em; line-height: 1.08; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h1, h2, h3, h4 { margin: 0; font-family: var(--font-sans); font-weight: 600; color: var(--ink); letter-spacing: -0.03em; line-height: 1.08; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
 h1 { font-size: var(--text-display); letter-spacing: -0.04em; }
 h2 { font-size: var(--text-section); }
 h3 { font-size: var(--text-title); line-height: 1.2; letter-spacing: -0.02em; }

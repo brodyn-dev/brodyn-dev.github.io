@@ -20,7 +20,9 @@ Personal and business website for BRODYN. It covers services (BI and analytics, 
 | `malaysia-labour-market.html` | Case study: Malaysia Labour Market Intelligence (web app, started in Power BI) |
 | `business-financial-review.html` | Case study: private business financial review (demo data) |
 | `assets/tokens.css`, `assets/base.css` | Design tokens and base reset |
+| `financial-tracker.html` | Case study: Local-First Financial Tracker |
 | `assets/site.css` | Shared site stylesheet |
+| `assets/fonts/`, `assets/covers/` | Self-hosted DM Sans (see `NOTICE.md`) and project cover art |
 | `CNAME`, `robots.txt`, `sitemap.xml` | Domain and search configuration |
 
 ## Run locally

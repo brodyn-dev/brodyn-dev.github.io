@@ -1,5 +1,12 @@
 # Progress Log
 
+## 2026-12-22 — Redesign "premium pass" (branch redesign/premium-pass, belum merge)
+
+- Audit: rupa terlalu "lukisan teknikal" (hatch, kotak tajam, mono kecil di mana-mana), tangga workflow dan pokok services padat, 4 card kosong tanpa gambar, header mobile 3 baris, hero mini card tak ada visual.
+- Ubah: DM Sans self-host (OFL, NOTICE.md), kad radius 16px + bayang lembut, hero dengan 3 thumbnail projek, workflow jadi 5 langkah mendatar, services jadi 6 kad, cover SVG abstrak (assets/covers), tajuk panjang dipecah jadi tajuk + subtajuk, header mobile dipendekkan, scroll reveal CSS sahaja.
+- Disemak: overflow 0 di 375px, contrast teks >= 4.5:1 (homepage + business review). Belum diuji: telefon sebenar, Safari/Firefox.
+- Item "Font Geist" tak relevan lagi (DM Sans dipakai).
+
 ## Status semasa (2026-12-15)
 
 - Branch `main`, bersih, sync dengan `origin/main`. Live di brodynhq.com. Repo **public**, `main` ada branch protection (PR diperlukan, admin boleh bypass).

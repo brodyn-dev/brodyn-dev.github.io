@@ -29,13 +29,11 @@
 <div class="actions"><a class="btn light" href="#services">Explore services <span aria-hidden="true">&crarr;</span></a><a class="btn ghost" href="#work">View the work</a></div>
 
 <aside class="window" aria-labelledby="win-title">
-<div class="win-bar"><span>Selected work &middot; 3 of 7</span><a href="#work">All projects</a></div>
-<h2 class="win-title" id="win-title">Built, shipped, explained.</h2>
-<p class="win-sub">Three projects from the portfolio, from data to working software.</p>
+<div class="win-bar"><h2 class="win-title" id="win-title">Built, shipped, explained.</h2><a href="#work">All 7 projects</a></div>
 <ul class="win-grid">
-<li><a class="mini" href="business-financial-review.html"><span class="mini-tag">Client work &middot; Finance &middot; Demo video</span><strong>Business Financial Review</strong><span class="mini-desc">A year of bookkeeping turned into profit, break-even and tax views.</span><span class="mini-go">Watch the tour</span></a></li>
-<li><a class="mini" href="malaysia-labour-market.html"><span class="mini-tag">Public data &middot; Live web app &middot; Case study</span><strong>Malaysia Labour Market Intelligence</strong><span class="mini-desc">Jobs, pay and prices from official open data, in English and Bahasa Melayu.</span><span class="mini-go">Read case study</span></a></li>
-<li><a class="mini" href="financial-tracker.html"><span class="mini-tag">Python &middot; Finance &middot; Demo video</span><strong>Local-First Financial Tracker</strong><span class="mini-desc">Statements in, categorised dashboard out. Runs on my own PC, with LHDN-first tax categories.</span><span class="mini-go">Watch the demo</span></a></li>
+<li><a class="mini" href="business-financial-review.html"><img src="assets/media/business-review-overview.jpg" alt="" width="640" height="400"><span class="mini-body"><span class="mini-tag">Client work</span><strong>Business Financial Review</strong><span class="mini-desc">A year of bookkeeping turned into profit, break-even and tax views.</span></span></a></li>
+<li><a class="mini" href="malaysia-labour-market.html"><img src="assets/media/labour-market-overview.png" alt="" width="640" height="400"><span class="mini-body"><span class="mini-tag">Public data</span><strong>Malaysia Labour Market Intelligence</strong><span class="mini-desc">Jobs, pay and prices from official open data, in two languages.</span></span></a></li>
+<li><a class="mini" href="financial-tracker.html"><img class="poster" src="assets/media/financial-tracker-poster.jpg" alt="" width="640" height="400"><span class="mini-body"><span class="mini-tag">Personal finance</span><strong>Local-First Financial Tracker</strong><span class="mini-desc">Statements in, categorised dashboard out, on my own PC.</span></span></a></li>
 </ul>
 </aside>
 </div></section>
@@ -47,24 +45,18 @@
 
 <section class="section" id="workflow"><div class="in">
 <div class="head"><p class="label">Workflow</p><h2>From raw records to a decision, <span class="dim">in five connected steps.</span></h2></div>
-<ol class="gantt" aria-label="The connected business workflow">
-<li style="--i:1"><div class="g-card"><span class="g-n">01 &middot; Collect</span><h3>Data Collection</h3><p>Microsoft Forms, SharePoint and digital data capture.</p></div></li>
-<li style="--i:2"><div class="g-card"><span class="g-n">02 &middot; Organise</span><h3>Data Management</h3><p>Structured records in SharePoint Lists, cleaned and prepared with Power Query.</p></div></li>
-<li style="--i:3"><div class="g-card"><span class="g-n">03 &middot; Connect</span><h3>Process Automation</h3><p>Power Automate workflows, notifications and email.</p></div></li>
-<li style="--i:4" class="key"><div class="g-card"><span class="g-n">04 &middot; Understand</span><h3>Business Intelligence</h3><p>Power BI dashboards and KPI reporting.</p></div></li>
-<li style="--i:5"><div class="g-card"><span class="g-n">05 &middot; Act</span><h3>Decision Support</h3><p>Management information and monthly performance reports.</p></div></li>
+<ol class="steps" aria-label="The connected business workflow">
+<li><span class="g-n">01 &middot; Collect</span><h3>Data Collection</h3><p>Microsoft Forms, SharePoint and digital data capture.</p></li>
+<li><span class="g-n">02 &middot; Organise</span><h3>Data Management</h3><p>Structured records in SharePoint Lists, cleaned and prepared with Power Query.</p></li>
+<li><span class="g-n">03 &middot; Connect</span><h3>Process Automation</h3><p>Power Automate workflows, notifications and email.</p></li>
+<li class="key"><span class="g-n">04 &middot; Understand</span><h3>Business Intelligence</h3><p>Power BI dashboards and KPI reporting.</p></li>
+<li><span class="g-n">05 &middot; Act</span><h3>Decision Support</h3><p>Management information and monthly performance reports.</p></li>
 </ol>
 </div></section>
 
 <section class="section" id="work"><div class="in">
-<div class="head split">
-<div><p class="label">Selected work</p><h2>Seven projects. <span class="dim">Each one states its scope and current stage.</span></h2></div>
-<div class="board" aria-label="Status of the seven projects"><p class="label">Status of the 7 projects</p>
-<ul>
-<li><span class="b-num">5</span><span class="b-name">Live, in use or published</span><span class="ticks" aria-hidden="true" style="--f:25"></span></li>
-<li><span class="b-num">2</span><span class="b-name">In development</span><span class="ticks" aria-hidden="true" style="--f:10"></span></li>
-</ul></div>
-</div>
+<div class="head"><p class="label">Selected work</p><h2>Seven projects. <span class="dim">Each one states its scope and current stage.</span></h2>
+<p class="stats"><span><b>5</b>live, in use or published</span><span><b>2</b>in development</span></p></div>
 
 <div class="cards">
 
@@ -106,7 +98,7 @@
 </div></article>
 
 <article class="card">
-<div class="plate"><span class="badge on">Self-hosted</span></div>
+<div class="plate"><img src="assets/covers/training.svg" alt="" width="640" height="360" loading="lazy"><span class="badge on">Self-hosted</span></div>
 <div class="card-body">
 <h3>Personal Training Log Dashboard</h3>
 <ul class="tech"><li>Docker</li><li>Self-hosted</li><li>Cloudflare Tunnel</li></ul>
@@ -119,7 +111,7 @@
 </div></article>
 
 <article class="card">
-<div class="plate"><span class="badge on">Live</span></div>
+<div class="plate"><img src="assets/covers/reading.svg" alt="" width="640" height="360" loading="lazy"><span class="badge on">Live</span></div>
 <div class="card-body">
 <h3>MeBooks Reading Tracker</h3>
 <ul class="tech"><li>React</li><li>Supabase</li><li>Vercel</li></ul>
@@ -132,7 +124,7 @@
 </div></article>
 
 <article class="card">
-<div class="plate"><span class="badge">In development</span></div>
+<div class="plate"><img src="assets/covers/records.svg" alt="" width="640" height="360" loading="lazy"><span class="badge">In development</span></div>
 <div class="card-body">
 <h3>Business Management System</h3>
 <ul class="tech"><li>SharePoint Lists</li><li>Power Automate</li></ul>
@@ -144,7 +136,7 @@
 </div></article>
 
 <article class="card">
-<div class="plate"><span class="badge">In development</span></div>
+<div class="plate"><img src="assets/covers/performance.svg" alt="" width="640" height="360" loading="lazy"><span class="badge">In development</span></div>
 <div class="card-body">
 <h3>Financial Performance Analysis</h3>
 <ul class="tech"><li>Microsoft Financial Sample</li><li>Power BI</li></ul>
@@ -160,14 +152,13 @@
 
 <section class="section" id="services"><div class="in">
 <div class="head"><p class="label">Services</p><h2>Start with a specific business problem. <span class="dim">Then connect the right data, reporting and digital tools around it.</span></h2></div>
-<div class="tree-root"><span class="brand" aria-hidden="true"><span class="mark"><i></i><i></i><i></i></span><span class="brand-text"><b>BRODYN</b></span></span></div>
-<ol class="tree-cols">
-<li><h3 class="t-head">Business Intelligence &amp; Data Analytics</h3><p class="t-desc">Make performance easier to understand, from clean source data to dashboards and recurring management reports.</p><ul class="t-items"><li>Interactive Power BI dashboards and KPI development</li><li>Data preparation, cleaning, transformation and analysis</li><li>Excel and Power Query reporting</li><li>Financial and operational performance monitoring</li><li>Data integration and reporting automation</li><li>Monthly performance reporting</li></ul></li>
-<li><h3 class="t-head">Business Process Automation</h3><p class="t-desc">Connect everyday information and reduce repetitive administrative steps.</p><ul class="t-items"><li>Microsoft Power Automate workflows</li><li>Automated notifications and email workflows</li><li>Microsoft Forms and SharePoint integration</li><li>Digital data collection and reporting setup</li><li>Workflow design and standardisation</li></ul></li>
-<li><h3 class="t-head">Business Management Systems</h3><p class="t-desc">Develop focused tracking solutions around your records, people and processes.</p><ul class="t-items"><li>SharePoint Lists for structured business records</li><li>Custom client and project tracking</li><li>Power Apps-based data entry interfaces, subject to feasibility</li><li>Connected workflows and operational reporting</li><li>Business process digitalisation</li></ul></li>
-<li><h3 class="t-head">Website Development &amp; Digital Presence</h3><p class="t-desc">Build a clear, professional place for people to understand your business and make contact.</p><ul class="t-items"><li>Business landing pages and portfolio websites</li><li>Responsive website design and setup</li><li>GitHub Pages deployment and custom domains</li><li>Website maintenance and content updates</li><li>Essential search visibility configuration</li></ul></li>
-<li><h3 class="t-head">Research, Reporting &amp; Decision Support</h3><p class="t-desc">Organise evidence and communicate findings to support operational and management decisions.</p><ul class="t-items"><li>Quantitative research support</li><li>Data analysis and visualisation</li><li>Operational and programme monitoring</li><li>Evidence-based business and management reporting</li><li>Management information dashboards</li><li>Research-oriented data projects</li></ul></li>
-<li><h3 class="t-head">Web &amp; App Development</h3><p class="t-desc">Custom web apps and internal tools, built from a clear problem to a working product.</p><ul class="t-items"><li>Responsive web apps built with React and Vite</li><li>Accounts and data with Supabase, including row-level security</li><li>Deployment on Vercel or GitHub Pages, with a custom domain</li><li>Internal tools that connect to your existing data and workflows</li><li>Security review and feature planning before launch</li></ul></li>
+<ol class="svc">
+<li><h3>Business Intelligence &amp; Data Analytics</h3><p class="t-desc">Make performance easier to understand, from clean source data to dashboards and recurring management reports.</p><ul class="t-items"><li>Interactive Power BI dashboards and KPI development</li><li>Data preparation, cleaning, transformation and analysis</li><li>Excel and Power Query reporting</li><li>Financial and operational performance monitoring</li><li>Data integration and reporting automation</li><li>Monthly performance reporting</li></ul></li>
+<li><h3>Business Process Automation</h3><p class="t-desc">Connect everyday information and reduce repetitive administrative steps.</p><ul class="t-items"><li>Microsoft Power Automate workflows</li><li>Automated notifications and email workflows</li><li>Microsoft Forms and SharePoint integration</li><li>Digital data collection and reporting setup</li><li>Workflow design and standardisation</li></ul></li>
+<li><h3>Business Management Systems</h3><p class="t-desc">Develop focused tracking solutions around your records, people and processes.</p><ul class="t-items"><li>SharePoint Lists for structured business records</li><li>Custom client and project tracking</li><li>Power Apps-based data entry interfaces, subject to feasibility</li><li>Connected workflows and operational reporting</li><li>Business process digitalisation</li></ul></li>
+<li><h3>Website Development &amp; Digital Presence</h3><p class="t-desc">Build a clear, professional place for people to understand your business and make contact.</p><ul class="t-items"><li>Business landing pages and portfolio websites</li><li>Responsive website design and setup</li><li>GitHub Pages deployment and custom domains</li><li>Website maintenance and content updates</li><li>Essential search visibility configuration</li></ul></li>
+<li><h3>Research, Reporting &amp; Decision Support</h3><p class="t-desc">Organise evidence and communicate findings to support operational and management decisions.</p><ul class="t-items"><li>Quantitative research support</li><li>Data analysis and visualisation</li><li>Operational and programme monitoring</li><li>Evidence-based business and management reporting</li><li>Management information dashboards</li><li>Research-oriented data projects</li></ul></li>
+<li><h3>Web &amp; App Development</h3><p class="t-desc">Custom web apps and internal tools, built from a clear problem to a working product.</p><ul class="t-items"><li>Responsive web apps built with React and Vite</li><li>Accounts and data with Supabase, including row-level security</li><li>Deployment on Vercel or GitHub Pages, with a custom domain</li><li>Internal tools that connect to your existing data and workflows</li><li>Security review and feature planning before launch</li></ul></li>
 </ol>
 <p class="tree-note">Custom solutions are scoped around business needs, technical feasibility and the licences required. Power Apps capability is developing; proposed features are confirmed before implementation.</p>
 </div></section>
