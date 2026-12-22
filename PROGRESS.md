@@ -29,7 +29,6 @@
 | Search Console | Tindakan user: submit semula `sitemap.xml` dan Request indexing untuk `financial-tracker.html` |
 | Grid Selected work | Kekalkan jumlah slot gandaan 4 bila tambah projek (card feature = 2 slot) |
 | URL repo `hafizz-training-log` | Link "View source" di card Training Log masih ada nama. Perlu user rename repo di GitHub, kemudian kemas kini link |
-| Nama dalam PDF sijil | Surname redacted; nama pertama mungkin ada. Perlu versi sijil baru jika mahu dibuang |
 | Nama syarikat & nama peribadi dalam git history | Commit lama kekal terdedah; tulis semula history tak disyorkan |
 | `metrain.brodynhq.com` masih hidup bila PC on | Tindakan user: letak Cloudflare Access (Allow → emel sendiri, One-time PIN) atau matikan tunnel; uji dalam incognito |
 | Font Geist | Rujukan guna Geist; kita guna system stack. Perlu host fail font sendiri jika mahu (lesen OFL), tunggu keputusan user |
@@ -38,7 +37,7 @@
 
 ## 2026-12-22 — Buang section Credentials (branch `chore/remove-credentials`)
 
-- Permintaan user: section sijil dan link nav/footer dibuang dari semua page. Fail PDF `assets/credentials/` masih ada (tak dilink) sampai user putuskan nak padam.
+- Permintaan user: section sijil dan link nav/footer dibuang dari semua page. Fail PDF `assets/credentials/` dipadam (user setuju). Salinan lama masih ada dalam sejarah git.
 
 ## 2026-12-22 — Highlight kerja client: Business Financial Review (branch `feature/business-financial-review`)
 
