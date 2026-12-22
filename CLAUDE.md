@@ -11,7 +11,7 @@ GitHub Pages serve terus dari branch `main` (takde GitHub Actions workflow) — 
 
 ## Struktur fail
 
-- `index.html` — homepage (hero, services, portfolio/work, skills, about, credentials, contact)
+- `index.html` — homepage (hero, services, portfolio/work, skills, about, contact)
 - `malaysia-labour-market.html`, `financial-tracker.html`, `business-financial-review.html` — case study page (kongsi stylesheet + nav dengan index)
 - `assets/media/` — video demo Financial Tracker + poster. **Data rekaan sahaja**; jangan letak video/screenshot dengan data kewangan sebenar
 - `assets/tokens.css` + `assets/base.css` — design tokens & reset

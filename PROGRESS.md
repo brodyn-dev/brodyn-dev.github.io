@@ -36,6 +36,10 @@
 
 ## Log Round (terbaru atas)
 
+## 2026-12-22 — Buang section Credentials (branch `chore/remove-credentials`)
+
+- Permintaan user: section sijil dan link nav/footer dibuang dari semua page. Fail PDF `assets/credentials/` masih ada (tak dilink) sampai user putuskan nak padam.
+
 ## 2026-12-22 — Highlight kerja client: Business Financial Review (branch `feature/business-financial-review`)
 
 - Ganti card analitik perniagaan lama dengan case study `business-financial-review.html` + video 24s + 3 screenshot (`assets/media/business-review-*`). Card feature 2 lajur pindah ke sini; Labour Market jadi card biasa (kedua depan). Hero mini: MeBooks diganti.

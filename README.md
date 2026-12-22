@@ -2,7 +2,7 @@
 
 Business Intelligence & Digital Solutions — **[brodynhq.com](https://brodynhq.com)**
 
-Personal and business website for BRODYN. It covers services (BI and analytics, automation, business systems, websites, research and reporting), selected projects, skills, credentials and contact details.
+Personal and business website for BRODYN. It covers services (BI and analytics, automation, business systems, websites, research and reporting), selected projects, skills and contact details.
 
 ## Tech
 
@@ -16,7 +16,7 @@ Personal and business website for BRODYN. It covers services (BI and analytics, 
 
 | Path | Purpose |
 |---|---|
-| `index.html` | Homepage: hero, services, selected work, skills, about, credentials, contact |
+| `index.html` | Homepage: hero, services, selected work, skills, about, contact |
 | `malaysia-labour-market.html` | Case study: Malaysia Labour Market Intelligence (web app, started in Power BI) |
 | `business-financial-review.html` | Case study: private business financial review (demo data) |
 | `assets/tokens.css`, `assets/base.css` | Design tokens and base reset |
