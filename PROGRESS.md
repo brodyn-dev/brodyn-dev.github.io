@@ -1,6 +1,11 @@
 # Progress Log
 
-## 2026-12-22 — Redesign "premium pass" (branch redesign/premium-pass, belum merge)
+## 2026-12-22 — Favicon, gambar preview link, page 404 (branch feature/favicon-preview-404)
+
+- `assets/icons/` (favicon.svg, apple-touch-icon.png, share-card.png 1200x630) + `favicon.ico`; meta og/twitter di 4 page; `404.html` guna path mula dengan "/" (GitHub Pages hidang di semua kedalaman URL).
+- Kalau tukar tagline, share-card.png kena dijana semula. Preview WhatsApp/LinkedIn di-cache oleh platform tu, mungkin lambat berubah.
+
+## 2026-12-22 — Redesign "premium pass" (PR #32, merged & live)
 
 - Audit: rupa terlalu "lukisan teknikal" (hatch, kotak tajam, mono kecil di mana-mana), tangga workflow dan pokok services padat, 4 card kosong tanpa gambar, header mobile 3 baris, hero mini card tak ada visual.
 - Ubah: DM Sans self-host (OFL, NOTICE.md), kad radius 16px + bayang lembut, hero dengan 3 thumbnail projek, workflow jadi 5 langkah mendatar, services jadi 6 kad, cover SVG abstrak (assets/covers), tajuk panjang dipecah jadi tajuk + subtajuk, header mobile dipendekkan, scroll reveal CSS sahaja.

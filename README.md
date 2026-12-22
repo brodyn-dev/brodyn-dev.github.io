@@ -23,6 +23,8 @@ Personal and business website for BRODYN. It covers services (BI and analytics, 
 | `financial-tracker.html` | Case study: Local-First Financial Tracker |
 | `assets/site.css` | Shared site stylesheet |
 | `assets/fonts/`, `assets/covers/` | Self-hosted DM Sans (see `NOTICE.md`) and project cover art |
+| `404.html` | Not-found page served by GitHub Pages |
+| `assets/icons/`, `favicon.ico` | Favicon, touch icon and link preview card |
 | `CNAME`, `robots.txt`, `sitemap.xml` | Domain and search configuration |
 
 ## Run locally
