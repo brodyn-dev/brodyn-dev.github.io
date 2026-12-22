@@ -18,6 +18,7 @@ Personal and business website for BRODYN. It covers services (BI and analytics, 
 |---|---|
 | `index.html` | Homepage: hero, services, selected work, skills, about, credentials, contact |
 | `malaysia-labour-market.html` | Case study: Malaysia Labour Market Intelligence (web app, started in Power BI) |
+| `business-financial-review.html` | Case study: private business financial review (demo data) |
 | `assets/tokens.css`, `assets/base.css` | Design tokens and base reset |
 | `assets/site.css` | Shared site stylesheet |
 | `assets/credentials/` | Privacy-edited course completion certificates (PDF) |

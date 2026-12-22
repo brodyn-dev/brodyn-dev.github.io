@@ -230,6 +230,9 @@ details[open] > summary::after { content: "\2212"; }
 .transcript { margin-top: var(--space-sm); font-size: var(--text-sm); }
 .transcript summary { color: var(--on-night); }
 .transcript ol { margin: var(--space-sm) 0 0; padding-left: 1.25em; list-style: decimal; color: var(--on-night-muted); display: grid; gap: 4px; }
+.wide { margin: var(--space-lg) 0 0; background: var(--night-2); border: 1px solid var(--night-rule); padding: 12px; }
+.wide video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--night); }
+.wide figcaption { font: 400 var(--text-xs)/1.5 var(--font-mono); color: var(--on-night-muted); margin-top: var(--space-sm); }
 .facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: var(--space-lg); }
 .facts li { font: 400 var(--text-xs)/1.2 var(--font-mono); color: var(--on-night-muted); border: 1px solid var(--night-rule); padding: 6px 10px; }
 

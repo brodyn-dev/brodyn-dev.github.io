@@ -36,10 +36,16 @@
 
 ## Log Round (terbaru atas)
 
+## 2026-12-22 — Highlight kerja client: Business Financial Review (branch `feature/business-financial-review`)
+
+- Ganti card analitik perniagaan lama dengan case study `business-financial-review.html` + video 24s + 3 screenshot (`assets/media/business-review-*`). Card feature 2 lajur pindah ke sini; Labour Market jadi card biasa (kedua depan). Hero mini: MeBooks diganti.
+- Privasi: semua angka dalam media ialah rekaan (salinan sementara projek, dibina semula dengan input rawak, label generik, tajuk naratif laporan sebenar diganti sebab ia dedahkan penemuan). Salinan sementara dah dipadam. JANGAN guna screenshot terus dari laporan sebenar.
+- Keputusan user: kerja ni patut ditonjolkan; jangan sebut jenis produk/nama client. Sitemap belum ditambah (tunggu user).
+
 ## 2026-12-22 — Refresh Financial Tracker (branch `feature/financial-tracker-refresh`)
 
 - Video demo dibina semula (37s, ada scene Patterns) daripada template awam `4538b2c` dengan data rekaan, dalam salinan sementara; poster baru. Teks page dikemas (Patterns, Map, anggaran cukai, tema).
-- Skrip video dalam repo template tak diubah: video + GIF di repo template masih versi 15 Dis. Kalau nak bina semula: tambah `generate_patterns` dalam `make_demo_ledger.py`, shot `patterns`, `DUR`/`TOTAL` = 37.4. Di Windows, jalankan `capture_shots.py` dari PowerShell (dari Git Bash, Edge headless hasilkan shot rosak).
+- Repo template pun dah dikemas (`a2edf24`): video, GIF, skrip. Perubahan skrip untuk rujukan: tambah `generate_patterns` dalam `make_demo_ledger.py`, shot `patterns`, `DUR`/`TOTAL` = 37.4. Di Windows, jalankan `capture_shots.py` dari PowerShell (dari Git Bash, Edge headless hasilkan shot rosak).
 
 ## 2026-12-22 — Highlight Labour Market web app (branch `feature/labour-market-web-highlight`)
 
