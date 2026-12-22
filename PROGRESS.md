@@ -40,7 +40,7 @@
 
 - Ganti card analitik perniagaan lama dengan case study `business-financial-review.html` + video 24s + 3 screenshot (`assets/media/business-review-*`). Card feature 2 lajur pindah ke sini; Labour Market jadi card biasa (kedua depan). Hero mini: MeBooks diganti.
 - Privasi: semua angka dalam media ialah rekaan (salinan sementara projek, dibina semula dengan input rawak, label generik, tajuk naratif laporan sebenar diganti sebab ia dedahkan penemuan). Salinan sementara dah dipadam. JANGAN guna screenshot terus dari laporan sebenar.
-- Keputusan user: kerja ni patut ditonjolkan; jangan sebut jenis produk/nama client. Sitemap belum ditambah (tunggu user).
+- Keputusan user: kerja ni patut ditonjolkan; jangan sebut jenis produk/nama client. Sitemap ditambah atas permintaan user.
 
 ## 2026-12-22 — Refresh Financial Tracker (branch `feature/financial-tracker-refresh`)
 
