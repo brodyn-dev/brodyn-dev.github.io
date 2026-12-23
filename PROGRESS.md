@@ -37,6 +37,11 @@
 
 ## Log Round (terbaru atas)
 
+## 2026-12-23 — Card SemakFaedah dalam Selected work (branch `feature/semakfaedah-card`, PR dan merge)
+
+- Card baharu (screenshot laman, label tidak rasmi), pautan footer, kiraan jadi 8 projek / 6 live.
+- Business Financial Review tak lagi `.feature` supaya grid kekal 4+4. Disemak 1366/800/375: tiada overflow.
+
 ## 2026-12-22 — Tamat sesi
 
 PR #27–#33 merged (highlight projek, case study, buang Credentials, redesign, favicon/404). Tiada kerja kod belum-commit; baki tindakan ada dalam Isu terbuka.
