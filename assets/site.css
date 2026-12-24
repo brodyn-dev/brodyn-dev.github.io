@@ -270,6 +270,19 @@ details[open] > summary::after { content: "\2212"; }
   .footer-links a { display: inline-flex; align-items: center; min-height: 44px; }
 }
 
+.links a.app-only { display: none; }
+
+/* ---------- installed app on a phone: menu at the bottom, within thumb reach ---------- */
+@media (display-mode: standalone) and (max-width: 62rem) {
+  /* A filtered ancestor would stop the fixed menu from sticking to the screen. */
+  .site-header.dark { backdrop-filter: none; }
+  .bar nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-toast); width: auto; flex-wrap: nowrap; justify-content: space-around; gap: 0; background: var(--night); border-top: 1px solid var(--night-rule); padding: 6px 8px calc(6px + env(safe-area-inset-bottom)); }
+  .bar nav a { flex: 1; justify-content: center; min-height: 48px; }
+  .bar .links a.app-only { display: inline-flex; }
+  .bar nav a[href$="#skills"], .bar nav a[href$="#about"], .bar > .btn { display: none; }
+  body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+}
+
 /* ---------- motion ---------- */
 /* Gentle rise as blocks enter the viewport. Opacity stays readable and unsupported browsers show the final state. */
 @media (prefers-reduced-motion: no-preference) {
