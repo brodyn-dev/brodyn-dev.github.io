@@ -32,12 +32,20 @@
 | Cover abstrak | 3 card guna ilustrasi (`assets/covers/`), ganti bila ada screenshot selamat |
 | Search Console | Tindakan user: submit semula `sitemap.xml`, Request indexing untuk case study |
 | Grid Selected work | Kekalkan jumlah slot gandaan 4 bila tambah projek (card feature = 2 slot) |
+| Teks "Role" di page MeBooks | User sahkan: "design, build and database rules, working with Claude Code" |
+| Skrip video | Salinan di `.claude/video-tools/` (lokal, gitignored); laluan dalam skrip perlu disemak sebelum guna semula |
 | Nombor SSM di footer | User semak sama ada patut dipaparkan |
 | URL repo `hafizz-training-log` | Link "View source" masih ada nama. User rename repo, kemudian kemas link |
 | Butiran lama dalam git history | Commit lama kekal terdedah; tulis semula history tak disyorkan |
 | DKIM `brodynhq.com` belum Enabled | Tindakan user: toggle di Microsoft Defender (CNAME dah naik 25 Dis; Microsoft belum sync) |
 
 ## Log Round (terbaru atas)
+
+## 2026-12-25 — Tamat sesi
+
+- Sesi ni: page SemakFaedah dan MeBooks dengan video, video Labour Market, label Watch demo, boleh di-install + menu bawah, kemas mobile, semakan security, DNS emel, MeBooks pindah domain, kemas fail .md (PR #35-#48).
+- Semakan akhir: website tiada build/test. MeBooks: build lokal gagal sebab komputer kehabisan memori; Vercel build commit yang sama berjaya.
+- Baki semuanya tindakan user (lihat Isu terbuka).
 
 ## 2026-12-25 — MeBooks pindah ke mebooks.brodynhq.com (PR #47, merged)
 
