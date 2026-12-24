@@ -10,7 +10,8 @@ GitHub Pages, repo `brodyn-dev/brodyn-dev.github.io`, domain `brodynhq.com` (fai
 ## 2. Peta fail
 
 - `index.html` — homepage (hero, workflow, work, services, skills, about, contact)
-- `malaysia-labour-market.html`, `financial-tracker.html`, `business-financial-review.html` — case study (kongsi stylesheet + nav)
+- Case study (kongsi stylesheet + nav): `malaysia-labour-market.html`, `semakfaedah.html`, `mebooks.html`, `financial-tracker.html`, `business-financial-review.html`. Page baru: sertakan CSP, `manifest.webmanifest` dan pautan nav `.app-only`
+- `manifest.webmanifest` (boleh di-install; tiada service worker), `_config.yml` (kecualikan CLAUDE.md & PROGRESS.md dari website; jangan tambah `.nojekyll`)
 - `404.html` — path mesti mula dengan `/`
 - `assets/tokens.css`, `assets/base.css` — design tokens & reset
 - `assets/site.css` — stylesheet utama (sistem v3 "premium": DM Sans, kad bucu bulat + bayang lembut, ruang lapang, hero & contact gelap, satu aksen teal; `--teal-ink` untuk teks atas cerah)
@@ -25,7 +26,7 @@ GitHub Pages, repo `brodyn-dev/brodyn-dev.github.io`, domain `brodynhq.com` (fai
 
 ## 4. Aliran kerja
 
-- Perubahan visual, copy atau besar = branch + PR; merge hanya selepas user setuju. Push terus ke `main` untuk perubahan besar tak dibenarkan.
+- Semua perubahan = branch + PR, termasuk nota dalaman; merge hanya selepas user setuju. Jangan push terus ke `main` (admin boleh bypass, jadi push akan lepas tanpa dihalang).
 - Commit message: English (ringkas, imperatif).
 - Lepas fix visual, semak grid dan overflow pada mobile, 2-lajur dan desktop lebar.
 
