@@ -23,6 +23,7 @@ GitHub Pages, repo `brodyn-dev/brodyn-dev.github.io`, domain `brodynhq.com` (fai
 
 - Preview lokal: server `static-preview` dalam `.claude/launch.json` (port 8799). CSS di-cache pelayar; hard reload bila semak.
 - Screenshot Edge headless: jalankan dari PowerShell, bukan Git Bash.
+- Video demo: skrip rakaman, slide dan muzik ada di `.claude/video-tools/` (lokal). Setiap projek guna muzik asal yang berlainan; data rekaan sahaja.
 
 ## 4. Aliran kerja
 
