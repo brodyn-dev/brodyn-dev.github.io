@@ -37,7 +37,7 @@
 
 ## Log Round (terbaru atas)
 
-## 2026-12-25 — Page case study SemakFaedah + video (branch `feature/semakfaedah-case-study`, menunggu user setuju merge)
+## 2026-12-25 — Page case study SemakFaedah + video (branch `feature/semakfaedah-case-study`, PR #35, user setuju, merged)
 
 - `semakfaedah.html` (struktur sama dengan Business Financial Review), video 24 saat tanpa audio dan 3 screenshot (jawapan rekaan, dari salinan lokal), link "Read case study" pada card.
 - Tiada CTA jualan pada page ni (projek awam bukan untung). `sitemap.xml` belum ditambah: tunggu user.
