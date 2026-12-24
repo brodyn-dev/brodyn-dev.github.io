@@ -38,6 +38,10 @@
 
 ## Log Round (terbaru atas)
 
+## 2026-12-25 — Kemas paparan mobile (branch `fix/mobile-layout`, menunggu user setuju merge)
+
+- CSS dalam media query sahaja: pautan menu dan footer 44px, video Financial Tracker di tengah, homepage lebih pendek (375px: 15997 ke 14261px) tanpa buang kandungan kecuali penerangan 3 kad kecil di hero.
+
 ## 2026-12-25 — DNS emel dan domain
 
 - DMARC `p=none` dipasang (laporan ke admin@). Lepas beberapa minggu laporan bersih, pertimbang `quarantine`.
