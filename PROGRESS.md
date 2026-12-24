@@ -5,7 +5,7 @@
 - Branch `main`, live di brodynhq.com. Repo **public**, `main` ada branch protection (PR diperlukan, admin boleh bypass).
 - Reka bentuk v3 "premium" (PR #32): DM Sans self-host, kad bucu bulat, hero dengan thumbnail 3 projek, workflow 5 langkah, services 6 kad.
 - Favicon, gambar preview link dan `404.html` (PR #33).
-- Halaman: `index.html`, 4 case study (Labour Market, SemakFaedah, Financial Tracker, Business Financial Review), semua ada video. Selected work: 8 card, 4 berlabel Watch demo.
+- Halaman: `index.html`, 5 case study (Labour Market, SemakFaedah, MeBooks, Financial Tracker, Business Financial Review), semua ada video. Selected work: 8 card, 5 berlabel Watch demo.
 - Boleh di-install sebagai app (manifest sahaja, tiada service worker).
 - Git lokal repo ni guna emel noreply GitHub (emel sebenar akan ditolak GH007).
 
@@ -38,9 +38,9 @@
 
 ## Log Round (terbaru atas)
 
-## 2026-12-25 — Page MeBooks + video (branch `feature/mebooks-case-study`, menunggu user setuju merge)
+## 2026-12-25 — Page MeBooks + video (branch `feature/mebooks-case-study`, PR #46, merged)
 
-- `mebooks.html`, video 35 saat (muzik asal), card guna screenshot + Watch demo. Dirakam dari app lokal dengan backend palsu: semua buku dan pembaca rekaan, database sebenar tak disentuh. `sitemap.xml` belum.
+- `mebooks.html`, video 35 saat (muzik asal), card guna screenshot + Watch demo. Dirakam dari app lokal dengan backend palsu: semua buku dan pembaca rekaan, database sebenar tak disentuh. Ditambah ke `sitemap.xml`.
 
 ## 2026-12-25 — Menu bawah untuk mod app (branch `feature/app-bottom-nav`)
 
