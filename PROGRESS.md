@@ -40,7 +40,7 @@
 
 ## 2026-12-25 — MeBooks pindah ke mebooks.brodynhq.com (branch `chore/mebooks-domain`)
 
-- Link card, page `mebooks.html` dan slide akhir video ditukar. Domain, DNS, Supabase dan code MeBooks dah siap & disahkan live. `mebooksv2.vercel.app` belum redirect.
+- Link card, page `mebooks.html` dan slide akhir video ditukar. Domain, DNS, Supabase dan code MeBooks dah siap & disahkan live. `mebooksv2.vercel.app` redirect 308 ke alamat baru (disahkan); reset password ok.
 
 ## 2026-12-25 — Page MeBooks + video (branch `feature/mebooks-case-study`, PR #46, merged)
 
