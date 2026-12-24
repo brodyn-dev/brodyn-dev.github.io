@@ -6,14 +6,15 @@
 - Reka bentuk v3 "premium" (PR #32): DM Sans self-host, kad bucu bulat, hero dengan thumbnail 3 projek, workflow 5 langkah, services 6 kad.
 - Favicon, gambar preview link dan `404.html` (PR #33).
 - Halaman: `index.html`, 5 case study (Labour Market, SemakFaedah, MeBooks, Financial Tracker, Business Financial Review), semua ada video. Selected work: 8 card, 5 berlabel Watch demo.
-- Boleh di-install sebagai app (manifest sahaja, tiada service worker).
+- Boleh di-install sebagai app (manifest sahaja, tiada service worker); mod app ada menu bawah.
+- MeBooks di `mebooks.brodynhq.com` (alamat lama redirect 308).
 - Git lokal repo ni guna emel noreply GitHub (emel sebenar akan ditolak GH007).
 
 ## Keputusan tetap
 
 - About: tak justify; perenggan dipisah dengan jarak (`gap`).
 - Card fork open-source mesti declare "customized open-source".
-- Visual besar dan perubahan copy = branch + PR. Nama laman rujukan visual tak didedahkan.
+- Semua perubahan = branch + PR. Nama laman rujukan visual tak didedahkan.
 - Repo kekal public (Pages free perlukan public). Lesen: all rights reserved.
 - Projek perniagaan persendirian: perihalan generik sahaja.
 - Media projek: data rekaan sahaja, tiada angka/nama/bank sebenar. Instance peribadi tak dilink awam; demo pihak lain mesti di-declare.
@@ -28,7 +29,7 @@
 | Uji peranti sebenar | Tindakan user: telefon sebenar (menu, hero, video + audio), Safari/Firefox |
 | Preview link | Tindakan user: hantar link di WhatsApp/LinkedIn (cache: cuba `?v=2`) |
 | Contrast 2 case page | Labour Market dan Financial Tracker belum diukur semula selepas redesign |
-| Cover abstrak | 4 card guna ilustrasi (`assets/covers/`), ganti bila ada screenshot selamat |
+| Cover abstrak | 3 card guna ilustrasi (`assets/covers/`), ganti bila ada screenshot selamat |
 | Search Console | Tindakan user: submit semula `sitemap.xml`, Request indexing untuk case study |
 | Grid Selected work | Kekalkan jumlah slot gandaan 4 bila tambah projek (card feature = 2 slot) |
 | Nombor SSM di footer | User semak sama ada patut dipaparkan |
@@ -38,7 +39,7 @@
 
 ## Log Round (terbaru atas)
 
-## 2026-12-25 — MeBooks pindah ke mebooks.brodynhq.com (branch `chore/mebooks-domain`)
+## 2026-12-25 — MeBooks pindah ke mebooks.brodynhq.com (PR #47, merged)
 
 - Link card, page `mebooks.html` dan slide akhir video ditukar. Domain, DNS, Supabase dan code MeBooks dah siap & disahkan live. `mebooksv2.vercel.app` redirect 308 ke alamat baru (disahkan); reset password ok.
 
@@ -46,7 +47,7 @@
 
 - `mebooks.html`, video 35 saat (muzik asal), card guna screenshot + Watch demo. Dirakam dari app lokal dengan backend palsu: semua buku dan pembaca rekaan, database sebenar tak disentuh. Ditambah ke `sitemap.xml`.
 
-## 2026-12-25 — Menu bawah untuk mod app (branch `feature/app-bottom-nav`)
+## 2026-12-25 — Menu bawah untuk mod app (PR #45, merged)
 
 - `display-mode: standalone` + skrin kecil: menu (Home, Services, Portfolio, Contact) tetap di bawah. Browser biasa tak berubah. Pautan `.app-only` ada dalam nav setiap page; page baru kena ada juga.
 - Belum diuji pada app yang di-install sebenar.
@@ -67,7 +68,7 @@
 - `_config.yml` mengecualikan CLAUDE.md dan PROGRESS.md daripada website (masih ada dalam repo public). Jangan tambah `.nojekyll`, pengecualian ni akan hilang.
 - `metrain` disahkan di belakang Cloudflare Access. Tiada secret dikesan dalam sejarah git.
 
-## 2026-12-25 — Website boleh di-install (branch `feature/installable-app`)
+## 2026-12-25 — Website boleh di-install (PR #40, merged)
 
 - `manifest.webmanifest` + ikon 192/512/maskable, dipaut pada semua page. Sengaja tanpa service worker: tiada JavaScript, tiada mod offline.
 
