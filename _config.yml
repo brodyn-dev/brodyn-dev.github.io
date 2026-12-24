@@ -1,0 +1,4 @@
+# Internal working notes: kept in the repo, not served on the website.
+exclude:
+  - CLAUDE.md
+  - PROGRESS.md
