@@ -37,6 +37,11 @@
 
 ## Log Round (terbaru atas)
 
+## 2026-12-25 — Label "Watch demo" pada 3 card
+
+- Card yang ada video dapat label ▶ Watch demo (CSS sahaja). Thumbnail SemakFaedah kini ke case study, bukan laman live.
+- Keputusan: Selected work kekal card (bukan video atau slide show).
+
 ## 2026-12-25 — Page case study SemakFaedah + video (branch `feature/semakfaedah-case-study`, PR #35, user setuju, merged)
 
 - `semakfaedah.html` (struktur sama dengan Business Financial Review), video 24 saat (muzik asal, dijana dengan skrip) dan 3 screenshot (jawapan rekaan, dari salinan lokal), link "Read case study" pada card.
