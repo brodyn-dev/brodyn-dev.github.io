@@ -1,6 +1,6 @@
 # Progress Log
 
-## Status semasa (2026-12-22)
+## Status semasa (2026-12-25)
 
 - Branch `main`, live di brodynhq.com. Repo **public**, `main` ada branch protection (PR diperlukan, admin boleh bypass).
 - Reka bentuk v3 "premium" (PR #32): DM Sans self-host, kad bucu bulat, hero dengan thumbnail 3 projek, workflow 5 langkah, services 6 kad.
@@ -33,10 +33,16 @@
 | Nombor SSM di footer | User semak sama ada patut dipaparkan |
 | URL repo `hafizz-training-log` | Link "View source" masih ada nama. User rename repo, kemudian kemas link |
 | Butiran lama dalam git history | Commit lama kekal terdedah; tulis semula history tak disyorkan |
-| DMARC + DKIM belum ada | Tindakan user: DKIM di Microsoft Defender, rekod di Cloudflare DNS |
-| Domain belum di-verify di GitHub Pages | Tindakan user: GitHub Settings, Pages, Add a domain |
+| DKIM `brodynhq.com` belum Enabled | Tindakan user: toggle di Microsoft Defender (CNAME dah naik 25 Dis; Microsoft belum sync) |
 
 ## Log Round (terbaru atas)
+
+## 2026-12-25 — DNS emel dan domain
+
+- DMARC `p=none` dipasang (laporan ke admin@). Lepas beberapa minggu laporan bersih, pertimbang `quarantine`.
+- Dua CNAME DKIM dipasang di Cloudflare; toggle Microsoft masih perlu dihidupkan.
+- `brodynhq.com` Verified di GitHub Pages; rekod TXT kekal.
+- `fin` dan `dazi` disahkan di belakang Cloudflare Access (senarai emel dalam policy tak disemak).
 
 ## 2026-12-25 — Semakan security ringan
 
