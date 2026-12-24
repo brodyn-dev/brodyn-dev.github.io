@@ -39,7 +39,7 @@
 
 ## 2026-12-25 — Page case study SemakFaedah + video (branch `feature/semakfaedah-case-study`, PR #35, user setuju, merged)
 
-- `semakfaedah.html` (struktur sama dengan Business Financial Review), video 24 saat tanpa audio dan 3 screenshot (jawapan rekaan, dari salinan lokal), link "Read case study" pada card.
+- `semakfaedah.html` (struktur sama dengan Business Financial Review), video 24 saat (muzik sama dengan video Business Financial Review) dan 3 screenshot (jawapan rekaan, dari salinan lokal), link "Read case study" pada card.
 - Tiada CTA jualan pada page ni (projek awam bukan untung). `sitemap.xml` belum ditambah: tunggu user.
 - Disemak: 375px tiada overflow, imej dan video dimuat. Contrast tak diukur semula (guna class sama dengan Business Financial Review).
 
