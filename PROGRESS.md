@@ -38,6 +38,10 @@
 
 ## Log Round (terbaru atas)
 
+## 2026-12-25 — Page MeBooks + video (branch `feature/mebooks-case-study`, menunggu user setuju merge)
+
+- `mebooks.html`, video 35 saat (muzik asal), card guna screenshot + Watch demo. Dirakam dari app lokal dengan backend palsu: semua buku dan pembaca rekaan, database sebenar tak disentuh. `sitemap.xml` belum.
+
 ## 2026-12-25 — Menu bawah untuk mod app (branch `feature/app-bottom-nav`)
 
 - `display-mode: standalone` + skrin kecil: menu (Home, Services, Portfolio, Contact) tetap di bawah. Browser biasa tak berubah. Pautan `.app-only` ada dalam nav setiap page; page baru kena ada juga.
