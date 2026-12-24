@@ -37,6 +37,10 @@
 
 ## Log Round (terbaru atas)
 
+## 2026-12-25 — Video cara guna Labour Market (branch `feature/labour-market-video`, PR #39, merged)
+
+- Video 32 saat di `malaysia-labour-market.html` (rakaman laman live, input contoh, muzik asal lain daripada SemakFaedah) + label Watch demo pada card.
+
 ## 2026-12-25 — Label "Watch demo" pada 3 card
 
 - Card yang ada video dapat label ▶ Watch demo (CSS sahaja). Thumbnail SemakFaedah kini ke case study, bukan laman live.
