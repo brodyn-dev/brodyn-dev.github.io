@@ -33,9 +33,15 @@
 | Nombor SSM di footer | User semak sama ada patut dipaparkan |
 | URL repo `hafizz-training-log` | Link "View source" masih ada nama. User rename repo, kemudian kemas link |
 | Butiran lama dalam git history | Commit lama kekal terdedah; tulis semula history tak disyorkan |
-| `metrain.brodynhq.com` hidup bila PC on | Tindakan user: Cloudflare Access (emel sendiri, One-time PIN) atau matikan tunnel |
+| DMARC + DKIM belum ada | Tindakan user: DKIM di Microsoft Defender, rekod di Cloudflare DNS |
+| Domain belum di-verify di GitHub Pages | Tindakan user: GitHub Settings, Pages, Add a domain |
 
 ## Log Round (terbaru atas)
+
+## 2026-12-25 — Semakan security ringan
+
+- `_config.yml` mengecualikan CLAUDE.md dan PROGRESS.md daripada website (masih ada dalam repo public). Jangan tambah `.nojekyll`, pengecualian ni akan hilang.
+- `metrain` disahkan di belakang Cloudflare Access. Tiada secret dikesan dalam sejarah git.
 
 ## 2026-12-25 — Website boleh di-install (branch `feature/installable-app`)
 
