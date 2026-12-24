@@ -5,7 +5,8 @@
 - Branch `main`, live di brodynhq.com. Repo **public**, `main` ada branch protection (PR diperlukan, admin boleh bypass).
 - Reka bentuk v3 "premium" (PR #32): DM Sans self-host, kad bucu bulat, hero dengan thumbnail 3 projek, workflow 5 langkah, services 6 kad.
 - Favicon, gambar preview link dan `404.html` (PR #33).
-- Halaman: `index.html`, 3 case study (Labour Market, Financial Tracker, Business Financial Review). Selected work: 7 card (Business Financial Review feature 2 lajur). Section Credentials dah dibuang (PR #31).
+- Halaman: `index.html`, 4 case study (Labour Market, SemakFaedah, Financial Tracker, Business Financial Review), semua ada video. Selected work: 8 card, 4 berlabel Watch demo.
+- Boleh di-install sebagai app (manifest sahaja, tiada service worker).
 - Git lokal repo ni guna emel noreply GitHub (emel sebenar akan ditolak GH007).
 
 ## Keputusan tetap
