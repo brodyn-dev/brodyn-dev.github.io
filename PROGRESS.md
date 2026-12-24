@@ -38,7 +38,12 @@
 
 ## Log Round (terbaru atas)
 
-## 2026-12-25 — Kemas paparan mobile (branch `fix/mobile-layout`, menunggu user setuju merge)
+## 2026-12-25 — Menu bawah untuk mod app (branch `feature/app-bottom-nav`)
+
+- `display-mode: standalone` + skrin kecil: menu (Home, Services, Portfolio, Contact) tetap di bawah. Browser biasa tak berubah. Pautan `.app-only` ada dalam nav setiap page; page baru kena ada juga.
+- Belum diuji pada app yang di-install sebenar.
+
+## 2026-12-25 — Kemas paparan mobile (PR #44, merged)
 
 - CSS dalam media query sahaja: pautan menu dan footer 44px, video Financial Tracker di tengah, homepage lebih pendek (375px: 15997 ke 14261px) tanpa buang kandungan kecuali penerangan 3 kad kecil di hero.
 
