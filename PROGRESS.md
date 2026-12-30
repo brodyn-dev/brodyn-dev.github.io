@@ -69,7 +69,6 @@
 - DMARC `p=none` dipasang (laporan ke admin@). Lepas beberapa minggu laporan bersih, pertimbang `quarantine`.
 - Dua CNAME DKIM dipasang di Cloudflare; toggle Microsoft masih perlu dihidupkan.
 - `brodynhq.com` Verified di GitHub Pages; rekod TXT kekal.
-- `fin` dan `projek` disahkan di belakang Cloudflare Access (senarai emel dalam policy tak disemak).
 
 ## 2026-12-25 — Semakan security ringan
 
