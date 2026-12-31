@@ -45,7 +45,7 @@
 
 - `website-design.html`, dipaut dari kad servis 04. Tiada CSS baru. Tiada harga atau tempoh siap (keputusan user); contoh dilabel projek sendiri, bukan kerja klien.
 - Keyword sasaran: "website design malaysia", "website design for small business". Cadangan carian Google sahaja, jumlah carian belum disemak.
-- Belum dalam `sitemap.xml` (tanya user dulu).
+- Ditambah ke `sitemap.xml` (user setuju).
 
 ## 2026-12-31 — Copy servis ikut masalah pelanggan (branch `feature/problem-led-services`)
 
