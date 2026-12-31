@@ -49,7 +49,13 @@
 
 ## Log Round (terbaru atas)
 
-## 2026-12-31 — Servis Profit & Cost Review (branch `feature/profit-cost-review`)
+## 2026-12-31 — Langkah seterusnya, notis privasi dan tempoh balasan (PR #58 dan #59, merged)
+
+- Section contact ada "What happens next" (3 langkah). `privacy.html` dwibahasa dipaut dari semua footer.
+- Tempoh balasan 2 hari bekerja ditulis di `index.html` dan `website-design.html` (keputusan user).
+- `sitemap.xml` sengaja tidak diubah: `privacy.html` belum dimasukkan.
+
+## 2026-12-31 — Servis Profit & Cost Review (PR #57, merged)
 
 - Kad servis 05 "Research, Reporting & Decision Support" diganti dengan "Profit & Cost Review"; contoh dipaut ke `business-financial-review.html`.
 - Had: analisis pengurusan sahaja, bukan perakaunan, audit atau cukai. Tiada harga atau tempoh. Emel minta pelanggan jangan lampirkan rekod kewangan dulu.
@@ -59,7 +65,7 @@
 - Services dinaikkan terus selepas hero (dulu di bawah 8 projek). Latar berselang ditukar: services, work, about.
 - "Request a quote" di hero, 6 kad servis, contact dan page website. Butang kad buka emel dengan soalan ikut servis; butang hero pergi ke section contact. Butang hero "View the work" diganti (pautan "All 8 projects" kekal di bawahnya).
 - Emel quote diuji user dari telefon sebenar: sampai.
-- Belum dibuat: borang (Microsoft Forms) dan tempoh balasan; tunggu keputusan user.
+- Belum dibuat: borang (Microsoft Forms); tunggu keputusan user.
 
 ## 2026-12-31 — Search Console
 
