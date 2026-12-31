@@ -33,6 +33,7 @@
 | Cover abstrak | 3 card guna ilustrasi (`assets/covers/`), ganti bila ada screenshot selamat |
 | Search Console | Tindakan user: semak 5 case study di URL Inspection, Request indexing hanya jika belum masuk. Tengok Performance hujung Jan 2027 |
 | Borang enquiry dan tempoh balasan | Keputusan user: perlu Microsoft Forms atau cukup emel bertemplat; tempoh balasan belum ditulis di laman |
+| Had servis Profit & Cost Review | Tindakan user: tanya MIA secara bertulis tentang had analisis pengurusan sebelum ambil bayaran pertama |
 | Harga dan tempoh servis website | Belum ditetapkan; page sengaja tak sebut |
 | Grid Selected work | Kekalkan jumlah slot gandaan 4 bila tambah projek (card feature = 2 slot) |
 | Teks "Role" di page MeBooks | User sahkan: "design, build and database rules, working with Claude Code" |
@@ -43,6 +44,11 @@
 | DKIM `brodynhq.com` belum Enabled | Tindakan user: toggle di Microsoft Defender (CNAME dah naik 25 Dis; Microsoft belum sync) |
 
 ## Log Round (terbaru atas)
+
+## 2026-12-31 — Servis Profit & Cost Review (branch `feature/profit-cost-review`)
+
+- Kad servis 05 "Research, Reporting & Decision Support" diganti dengan "Profit & Cost Review"; contoh dipaut ke `business-financial-review.html`.
+- Had: analisis pengurusan sahaja, bukan perakaunan, audit atau cukai. Tiada harga atau tempoh. Emel minta pelanggan jangan lampirkan rekod kewangan dulu.
 
 ## 2026-12-31 — Laluan quote (PR #55, merged)
 
