@@ -1,11 +1,12 @@
 # Progress Log
 
-## Status semasa (2026-12-25)
+## Status semasa (2026-12-31)
 
 - Branch `main`, live di brodynhq.com. Repo **public**, `main` ada branch protection (PR diperlukan, admin boleh bypass).
 - Reka bentuk v3 "premium" (PR #32): DM Sans self-host, kad bucu bulat, hero dengan thumbnail 3 projek, workflow 5 langkah, services 6 kad.
 - Favicon, gambar preview link dan `404.html` (PR #33).
 - Halaman: `index.html`, 5 case study (Labour Market, SemakFaedah, MeBooks, Financial Tracker, Business Financial Review), semua ada video. Selected work: 8 card, 5 berlabel Watch demo.
+- Page servis: `website-design.html` (live, dah di-index Google 31 Dis). 6 kad servis bermula dengan masalah pelanggan.
 - Boleh di-install sebagai app (manifest sahaja, tiada service worker); mod app ada menu bawah.
 - MeBooks di `mebooks.brodynhq.com` (alamat lama redirect 308).
 - Git lokal repo ni guna emel noreply GitHub (emel sebenar akan ditolak GH007).
@@ -30,7 +31,9 @@
 | Preview link | Tindakan user: hantar link di WhatsApp/LinkedIn (cache: cuba `?v=2`) |
 | Contrast 2 case page | Labour Market dan Financial Tracker belum diukur semula selepas redesign |
 | Cover abstrak | 3 card guna ilustrasi (`assets/covers/`), ganti bila ada screenshot selamat |
-| Search Console | Tindakan user: submit semula `sitemap.xml`, Request indexing untuk case study |
+| Search Console | Sitemap dah di-submit (user, 31 Dis); status Success belum disahkan. Tindakan user: semak 5 case study di URL Inspection, Request indexing hanya jika belum masuk. Tengok Performance hujung Jan 2027 |
+| Butang emel | Tindakan user: hantar emel ujian dari telefon, pastikan sampai ke `admin@brodynhq.com` |
+| Harga dan tempoh servis website | Belum ditetapkan; page sengaja tak sebut |
 | Grid Selected work | Kekalkan jumlah slot gandaan 4 bila tambah projek (card feature = 2 slot) |
 | Teks "Role" di page MeBooks | User sahkan: "design, build and database rules, working with Claude Code" |
 | Skrip video | Salinan di `.claude/video-tools/` (lokal, gitignored); laluan dalam skrip perlu disemak sebelum guna semula |
@@ -41,13 +44,19 @@
 
 ## Log Round (terbaru atas)
 
-## 2026-12-31 — Page servis website (branch `feature/website-design-page`)
+## 2026-12-31 — Search Console
+
+- User submit `https://brodynhq.com/sitemap.xml` (sebelum ini belum pernah ada dalam senarai; hanya Labour Market dan SemakFaedah). Property jenis domain, jadi guna alamat penuh.
+- URL Inspection: `website-design.html` "URL is on Google", tak perlu Request indexing.
+- Page servis kedua (laporan Excel/Power BI) ditangguh sampai nampak data Performance.
+
+## 2026-12-31 — Page servis website (PR #52, merged)
 
 - `website-design.html`, dipaut dari kad servis 04. Tiada CSS baru. Tiada harga atau tempoh siap (keputusan user); contoh dilabel projek sendiri, bukan kerja klien.
 - Keyword sasaran: "website design malaysia", "website design for small business". Cadangan carian Google sahaja, jumlah carian belum disemak.
 - Ditambah ke `sitemap.xml` (user setuju).
 
-## 2026-12-31 — Copy servis ikut masalah pelanggan (branch `feature/problem-led-services`)
+## 2026-12-31 — Copy servis ikut masalah pelanggan (PR #51, merged)
 
 - 6 kad servis: tambah satu ayat masalah (`.t-problem`) dan tulis semula penerangan. Nama servis dan senarai bullet kekal.
 - Masalah ialah andaian daripada senarai servis, bukan petikan pelanggan; jangan letak tanda petik.
