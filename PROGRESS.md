@@ -43,6 +43,12 @@
 
 ## Log Round (terbaru atas)
 
+## 2026-12-31 — Laluan quote (branch `feature/quote-path`)
+
+- Services dinaikkan terus selepas hero (dulu di bawah 8 projek). Latar berselang ditukar: services, work, about.
+- "Request a quote" di hero, 6 kad servis, contact dan page website. Butang kad buka emel dengan soalan ikut servis; butang hero pergi ke section contact. Butang hero "View the work" diganti (pautan "All 8 projects" kekal di bawahnya).
+- Belum dibuat: borang (Microsoft Forms) dan tempoh balasan; tunggu keputusan user.
+
 ## 2026-12-31 — Search Console
 
 - User submit `https://brodynhq.com/sitemap.xml` (sebelum ini belum pernah ada dalam senarai; hanya Labour Market dan SemakFaedah). Property jenis domain, jadi guna alamat penuh.

@@ -9,7 +9,7 @@
 .sheet { position: relative; background: var(--paper); }
 .in { max-width: 1240px; margin-inline: auto; padding-inline: clamp(20px, 4vw, 48px); position: relative; }
 .section { position: relative; z-index: 1; padding-block: var(--section-gap); }
-#work, #skills { background: var(--wash); }
+#services, #work, #about { background: var(--wash); }
 .skip { position: absolute; left: var(--space-sm); top: -100px; background: var(--paper); color: var(--ink); padding: var(--space-sm) var(--space-md); z-index: var(--z-toast); font-size: var(--text-sm); }
 .skip:focus { top: var(--space-sm); }
 
@@ -143,6 +143,8 @@ details[open] > summary::after { content: "\2212"; }
 .t-items { display: grid; gap: 8px; align-content: start; border-top: 1px solid var(--line); padding-top: var(--space-md); }
 .t-items li { position: relative; padding-left: 20px; font-size: var(--text-sm); line-height: 1.5; color: var(--body); }
 .t-items li::before { content: ""; position: absolute; left: 2px; top: 0.55em; width: 8px; height: 4px; border-left: 2px solid var(--teal-ink); border-bottom: 2px solid var(--teal-ink); rotate: -45deg; }
+.svc-foot { margin-top: auto; padding-top: var(--space-sm); display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.svc-foot .btn { min-height: 44px; }
 .tree-note { margin-top: var(--space-xl); font-size: var(--text-sm); color: var(--muted); max-width: 80ch; }
 
 /* ---------- skills ---------- */
