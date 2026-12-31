@@ -41,6 +41,11 @@
 
 ## Log Round (terbaru atas)
 
+## 2026-12-31 — Copy servis ikut masalah pelanggan (branch `feature/problem-led-services`)
+
+- 6 kad servis: tambah satu ayat masalah (`.t-problem`) dan tulis semula penerangan. Nama servis dan senarai bullet kekal.
+- Masalah ialah andaian daripada senarai servis, bukan petikan pelanggan; jangan letak tanda petik.
+
 ## 2026-12-25 — Tamat sesi
 
 - Sesi ni: page SemakFaedah dan MeBooks dengan video, video Labour Market, label Watch demo, boleh di-install + menu bawah, kemas mobile, semakan security, DNS emel, MeBooks pindah domain, kemas fail .md (PR #35-#48).

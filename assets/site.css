@@ -138,6 +138,7 @@ details[open] > summary::after { content: "\2212"; }
 .svc { counter-reset: s; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .svc > li { counter-increment: s; display: flex; flex-direction: column; gap: var(--space-md); padding: 32px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; box-shadow: var(--shadow); }
 .svc > li::before { content: counter(s, decimal-leading-zero); font-weight: 700; font-size: var(--text-sm); color: var(--teal-ink); }
+.t-problem { font-weight: 600; line-height: 1.45; color: var(--ink); }
 .t-desc { font-size: var(--text-sm); color: var(--muted); }
 .t-items { display: grid; gap: 8px; align-content: start; border-top: 1px solid var(--line); padding-top: var(--space-md); }
 .t-items li { position: relative; padding-left: 20px; font-size: var(--text-sm); line-height: 1.5; color: var(--body); }
