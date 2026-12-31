@@ -7,7 +7,7 @@
 - Favicon, gambar preview link dan `404.html` (PR #33).
 - Halaman: `index.html`, 5 case study (Labour Market, SemakFaedah, MeBooks, Financial Tracker, Business Financial Review), semua ada video. Selected work: 8 card, 5 berlabel Watch demo.
 - Page servis: `website-design.html` (live, dah di-index Google 31 Dis). 6 kad servis bermula dengan masalah pelanggan.
-- Contact ada "What happens next" (3 langkah, tanpa janji tempoh) dan `privacy.html` dwibahasa.
+- Contact ada "What happens next" (3 langkah; balasan dalam 2 hari bekerja) dan `privacy.html` dwibahasa.
 - Boleh di-install sebagai app (manifest sahaja, tiada service worker); mod app ada menu bawah.
 - MeBooks di `mebooks.brodynhq.com` (alamat lama redirect 308).
 - Git lokal repo ni guna emel noreply GitHub (emel sebenar akan ditolak GH007).
@@ -23,6 +23,7 @@
 - Tiada JavaScript (CSP `script-src 'none'`). Font di-host sendiri (CSP `font-src 'self'`), lesen direkod dalam `NOTICE.md`.
 - Contrast min 4.5:1, diukur. Tiada metrik/testimoni/logo klien rekaan.
 - Nama peribadi tak disebut dalam copy website.
+- Tempoh balasan enquiry: 2 hari bekerja (user, 2026-12-31). Tukar di `index.html` dan `website-design.html` serentak.
 
 ## Isu terbuka
 
@@ -33,7 +34,7 @@
 | Contrast 2 case page | Labour Market dan Financial Tracker belum diukur semula selepas redesign |
 | Cover abstrak | 3 card guna ilustrasi (`assets/covers/`), ganti bila ada screenshot selamat |
 | Search Console | Tindakan user: semak 5 case study di URL Inspection, Request indexing hanya jika belum masuk. Tengok Performance hujung Jan 2027 |
-| Borang enquiry dan tempoh balasan | Keputusan user: perlu Microsoft Forms atau cukup emel bertemplat; tempoh balasan belum ditulis di laman |
+| Borang enquiry | Keputusan user: perlu Microsoft Forms atau cukup emel bertemplat |
 | Had servis Profit & Cost Review | Tindakan user: tanya MIA secara bertulis tentang had analisis pengurusan sebelum ambil bayaran pertama |
 | Notis privasi | Draf ikut PDPA s.7, belum disemak peguam. Keputusan user: tempoh simpan emel enquiry (sekarang "selagi perlu"), dan sebut alat AI jika enquiry diproses dengannya. Belum dalam `sitemap.xml` |
 | Hosting laman pelanggan | GitHub Pages ada had untuk kegunaan bisnes; teks servis website masih menyebutnya |
