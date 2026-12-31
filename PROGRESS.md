@@ -7,6 +7,7 @@
 - Favicon, gambar preview link dan `404.html` (PR #33).
 - Halaman: `index.html`, 5 case study (Labour Market, SemakFaedah, MeBooks, Financial Tracker, Business Financial Review), semua ada video. Selected work: 8 card, 5 berlabel Watch demo.
 - Page servis: `website-design.html` (live, dah di-index Google 31 Dis). 6 kad servis bermula dengan masalah pelanggan.
+- Contact ada "What happens next" (3 langkah, tanpa janji tempoh) dan `privacy.html` dwibahasa.
 - Boleh di-install sebagai app (manifest sahaja, tiada service worker); mod app ada menu bawah.
 - MeBooks di `mebooks.brodynhq.com` (alamat lama redirect 308).
 - Git lokal repo ni guna emel noreply GitHub (emel sebenar akan ditolak GH007).
@@ -34,6 +35,8 @@
 | Search Console | Tindakan user: semak 5 case study di URL Inspection, Request indexing hanya jika belum masuk. Tengok Performance hujung Jan 2027 |
 | Borang enquiry dan tempoh balasan | Keputusan user: perlu Microsoft Forms atau cukup emel bertemplat; tempoh balasan belum ditulis di laman |
 | Had servis Profit & Cost Review | Tindakan user: tanya MIA secara bertulis tentang had analisis pengurusan sebelum ambil bayaran pertama |
+| Notis privasi | Draf ikut PDPA s.7, belum disemak peguam. Keputusan user: tempoh simpan emel enquiry (sekarang "selagi perlu"), dan sebut alat AI jika enquiry diproses dengannya. Belum dalam `sitemap.xml` |
+| Hosting laman pelanggan | GitHub Pages ada had untuk kegunaan bisnes; teks servis website masih menyebutnya |
 | Harga dan tempoh servis website | Belum ditetapkan; page sengaja tak sebut |
 | Grid Selected work | Kekalkan jumlah slot gandaan 4 bila tambah projek (card feature = 2 slot) |
 | Teks "Role" di page MeBooks | User sahkan: "design, build and database rules, working with Claude Code" |
