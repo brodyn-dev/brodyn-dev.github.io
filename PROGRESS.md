@@ -31,8 +31,7 @@
 | Preview link | Tindakan user: hantar link di WhatsApp/LinkedIn (cache: cuba `?v=2`) |
 | Contrast 2 case page | Labour Market dan Financial Tracker belum diukur semula selepas redesign |
 | Cover abstrak | 3 card guna ilustrasi (`assets/covers/`), ganti bila ada screenshot selamat |
-| Search Console | Sitemap dah di-submit (user, 31 Dis); status Success belum disahkan. Tindakan user: semak 5 case study di URL Inspection, Request indexing hanya jika belum masuk. Tengok Performance hujung Jan 2027 |
-| Butang emel | Tindakan user: hantar emel ujian dari telefon, pastikan sampai ke `admin@brodynhq.com` |
+| Search Console | Tindakan user: semak 5 case study di URL Inspection, Request indexing hanya jika belum masuk. Tengok Performance hujung Jan 2027 |
 | Harga dan tempoh servis website | Belum ditetapkan; page sengaja tak sebut |
 | Grid Selected work | Kekalkan jumlah slot gandaan 4 bila tambah projek (card feature = 2 slot) |
 | Teks "Role" di page MeBooks | User sahkan: "design, build and database rules, working with Claude Code" |
@@ -47,6 +46,8 @@
 ## 2026-12-31 — Search Console
 
 - User submit `https://brodynhq.com/sitemap.xml` (sebelum ini belum pernah ada dalam senarai; hanya Labour Market dan SemakFaedah). Property jenis domain, jadi guna alamat penuh.
+- Sitemap: status Success, 7 discovered pages.
+- Emel ujian ke `admin@brodynhq.com` sampai (diuji user).
 - URL Inspection: `website-design.html` "URL is on Google", tak perlu Request indexing.
 - Page servis kedua (laporan Excel/Power BI) ditangguh sampai nampak data Performance.
 
