@@ -32,6 +32,7 @@
 | Contrast 2 case page | Labour Market dan Financial Tracker belum diukur semula selepas redesign |
 | Cover abstrak | 3 card guna ilustrasi (`assets/covers/`), ganti bila ada screenshot selamat |
 | Search Console | Tindakan user: semak 5 case study di URL Inspection, Request indexing hanya jika belum masuk. Tengok Performance hujung Jan 2027 |
+| Borang enquiry dan tempoh balasan | Keputusan user: perlu Microsoft Forms atau cukup emel bertemplat; tempoh balasan belum ditulis di laman |
 | Harga dan tempoh servis website | Belum ditetapkan; page sengaja tak sebut |
 | Grid Selected work | Kekalkan jumlah slot gandaan 4 bila tambah projek (card feature = 2 slot) |
 | Teks "Role" di page MeBooks | User sahkan: "design, build and database rules, working with Claude Code" |
@@ -43,10 +44,11 @@
 
 ## Log Round (terbaru atas)
 
-## 2026-12-31 — Laluan quote (branch `feature/quote-path`)
+## 2026-12-31 — Laluan quote (PR #55, merged)
 
 - Services dinaikkan terus selepas hero (dulu di bawah 8 projek). Latar berselang ditukar: services, work, about.
 - "Request a quote" di hero, 6 kad servis, contact dan page website. Butang kad buka emel dengan soalan ikut servis; butang hero pergi ke section contact. Butang hero "View the work" diganti (pautan "All 8 projects" kekal di bawahnya).
+- Emel quote diuji user dari telefon sebenar: sampai.
 - Belum dibuat: borang (Microsoft Forms) dan tempoh balasan; tunggu keputusan user.
 
 ## 2026-12-31 — Search Console
