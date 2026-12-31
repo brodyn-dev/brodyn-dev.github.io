@@ -11,6 +11,7 @@ GitHub Pages, repo `brodyn-dev/brodyn-dev.github.io`, domain `brodynhq.com` (fai
 
 - `index.html` — homepage (hero, workflow, work, services, skills, about, contact)
 - Case study (kongsi stylesheet + nav): `malaysia-labour-market.html`, `semakfaedah.html`, `mebooks.html`, `financial-tracker.html`, `business-financial-review.html`. Page baru: sertakan CSP, `manifest.webmanifest` dan pautan nav `.app-only`
+- `website-design.html` — page servis website (guna gaya case study; dipaut dari kad servis 04)
 - `manifest.webmanifest` (boleh di-install; tiada service worker), `_config.yml` (kecualikan CLAUDE.md & PROGRESS.md dari website; jangan tambah `.nojekyll`)
 - `404.html` — path mesti mula dengan `/`
 - `assets/tokens.css`, `assets/base.css` — design tokens & reset

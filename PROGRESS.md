@@ -41,6 +41,12 @@
 
 ## Log Round (terbaru atas)
 
+## 2026-12-31 — Page servis website (branch `feature/website-design-page`)
+
+- `website-design.html`, dipaut dari kad servis 04. Tiada CSS baru. Tiada harga atau tempoh siap (keputusan user); contoh dilabel projek sendiri, bukan kerja klien.
+- Keyword sasaran: "website design malaysia", "website design for small business". Cadangan carian Google sahaja, jumlah carian belum disemak.
+- Ditambah ke `sitemap.xml` (user setuju).
+
 ## 2026-12-31 — Copy servis ikut masalah pelanggan (branch `feature/problem-led-services`)
 
 - 6 kad servis: tambah satu ayat masalah (`.t-problem`) dan tulis semula penerangan. Nama servis dan senarai bullet kekal.
